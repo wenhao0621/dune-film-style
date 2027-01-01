@@ -1,0 +1,1066 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>沙丘 · 电影美术与创作手册</title>
+<style>
+:root{color-scheme:dark;--ink:#f1e7d8;--muted:#b1a89c;--line:#403c35;--paper:#191815;--gold:#e7b77c;--serif:"Songti SC","Noto Serif CJK SC",SimSun,serif;--mono:"SFMono-Regular",Consolas,monospace}*{box-sizing:border-box}body{background:#141310;color:var(--ink);font:15px/1.75 "PingFang SC","Microsoft YaHei",sans-serif;margin:0 auto;max-width:1680px;padding:0 4.5%}button,input,textarea{font:inherit;color:inherit;border:none;background:none}button{cursor:pointer}button:hover,a:hover{color:white;background-color:#35312a}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}a{color:var(--gold);text-underline-offset:4px}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:600}h1{font-size:clamp(27px,3vw,44px);letter-spacing:.055em;line-height:1.3}h2{font-size:25px}h3{font-size:20px}b,strong{font-weight:600}.muted,small{color:var(--muted)}small{font-size:12px}header,.brand,nav,.line,.pair,.actions,.mode{display:flex;align-items:center}header{justify-content:space-between;padding:24px 0 18px;border-bottom:1px solid var(--line);gap:16px}.brand{gap:15px;white-space:nowrap;font-size:14px;letter-spacing:.12em}.brand b{font-family:var(--serif);font-size:32px;color:var(--gold);letter-spacing:.16em}.brand span{border-left:1px solid var(--line);padding-left:16px;color:#d9cbb8}nav{gap:clamp(6px,1.6vw,32px);flex-wrap:wrap}nav button{border-bottom:2px solid transparent;padding:9px 2px;color:var(--muted);font-size:14px}nav button.on{color:var(--gold);border-color:var(--gold)}main{display:grid;grid-template-columns:192px minmax(0,1.45fr) minmax(332px,1fr);gap:clamp(21px,2.8vw,50px);padding:32px 0 40px}.eyebrow,.num,.code{font:12px/1.6 var(--mono);letter-spacing:.115em;text-transform:uppercase;color:var(--gold)}.eyebrow{margin-bottom:12px}.num{color:var(--muted)}.line,.pair{justify-content:space-between;gap:10px}.line{margin-bottom:14px}.scene{display:grid;grid-template-columns:25px 1fr 42px;text-align:left;align-items:center;gap:3px;border-top:1px solid #302d27;padding:8px 9px;width:100%;font-size:14px;white-space:nowrap}.scene i{height:12px}.scene.on{background:#322b21;color:var(--gold);box-shadow:inset 2px 0 var(--gold)}.scene.on .num{color:var(--gold)}section,aside{min-width:0}.heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:18px;flex-wrap:wrap}.heading .muted{letter-spacing:.08em;font-size:14px}.diagram svg{display:block;width:100%;height:auto}figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 8px;margin:8px 0 16px;font-size:12px;color:var(--muted)}.palette{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin-bottom:16px}.swatch{padding:0;font:13px/2.25 var(--mono);color:#ddd2bf;text-align:left}.swatch i{display:block;height:45px;border:1px solid #ffffff10}dl{margin:0}.spec{border-top:1px solid var(--line);display:grid;grid-template-columns:52px 1fr;gap:10px;padding:9px 0;font-size:14px}dt{color:var(--gold);letter-spacing:.18em}dd{margin:0}.pane{background:#1e1c18;padding:22px 23px;border-top:1px solid #a88557;height:fit-content}.pane h2{font-size:23px}.mode{align-items:stretch;gap:4px;margin:12px 0 17px}.mode button,.down{padding:8px 9px;background-color:#292722;color:#d6cabb;font-size:14px;flex:1;white-space:nowrap}.mode button:hover,.down:hover{background:#39342b}.mode button.on,.primary{background:var(--gold);color:#251b12}.primary:hover{background:#f9d7a7;color:#241a0f}input,textarea{border:1px solid #534d41;width:100%;margin:7px 0 15px;background:#151411;padding:10px 12px;border-radius:0}textarea{resize:vertical;height:298px;line-height:1.85;font-size:14px;margin-bottom:10px}label{font-size:14px}.actions{gap:8px}.actions button{padding:10px 15px;flex:1;font-size:14px}#status{color:var(--gold);font-size:13px;min-height:24px;margin-top:6px}#patterns{border-top:1px solid var(--line);padding:26px 0 45px;display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;gap:24px}#patterns p{margin:12px 0;font-size:14px;color:var(--muted)}.sample{aspect-ratio:1.8;background-repeat:repeat;background-size:33.33333333% auto;margin-bottom:10px}.tile .pair{font-size:14px}.tile .down{flex:0;font:13px var(--mono);padding:6px 11px}.tile.on b{color:var(--gold)}.tile.on .sample{outline:1px solid var(--gold);outline-offset:3px}.tile .desc{font-size:13px;color:var(--muted);margin-top:7px}.text{font-size:13px;color:var(--gold);border-bottom:1px solid var(--gold);padding:0}.foot{padding:18px 0 30px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.guide{margin:42px auto 70px;max-width:966px;font-size:16px;line-height:1.95;overflow-wrap:anywhere}.guide a{font-size:.94em}.guide h1{margin-bottom:30px;font-size:34px}.guide p{margin:14px 0}.guide h2{border-top:1px solid var(--line);margin:35px 0 12px;padding-top:22px;color:var(--gold);font-size:24px}.guide h3{font-size:20px;margin-top:28px}.guide li{margin:10px 0}.guide blockquote{margin:20px 0;background-color:#211f1a;border-left:2px solid var(--gold);padding:6px 22px}.guide table{border-collapse:collapse;font-size:14px;line-height:1.8;min-width:560px;width:100%}.guide th,.guide td{text-align:left;vertical-align:top;border:1px solid var(--line);padding:10px}.guide th{color:var(--gold);background:#2c2820}.guide td:first-child{min-width:100px}.scroll{overflow:auto;margin:14px 0}code{font-family:var(--mono);font-size:.92em;color:#f5d5ad}#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#e7c08f;color:#171411;padding:8px 18px;border-radius:4px;font-size:14px;box-shadow:0 6px 25px #0006;z-index:5}button,textarea,input{touch-action:manipulation}[hidden]{display:none!important}
+@media(min-width:1500px){main{grid-template-columns:215px minmax(0,1.45fr) minmax(355px,1fr)}.scene{padding:10px}.spec{font-size:15px}textarea{height:350px}}
+@media(max-width:1180px){body{padding:0 3%}main{grid-template-columns:166px minmax(0,1.2fr) minmax(304px,1fr);gap:22px}.scene{grid-template-columns:20px 1fr 38px;font-size:13px}.pane{padding:18px 16px}.heading .muted{font-size:13px}.heading h1{font-size:30px}.brand span{display:none}.mode button{padding:7px 5px}#patterns{gap:16px}}
+@media(max-width:960px){main{grid-template-columns:minmax(0,1.1fr) minmax(300px,1fr);padding-top:18px}aside{grid-column:1/-1}#scenes{display:grid;grid-template-columns:repeat(4,1fr);column-gap:10px}.scene{padding:7px}.scene i{height:9px}aside .eyebrow{margin-bottom:8px}.brand{gap:0}nav{gap:13px}nav button{font-size:13px}#patterns{grid-template-columns:repeat(3,1fr)}#patterns .intro{grid-column:1/-1}.guide{margin-top:28px}.swatch{font-size:12px}}
+@media(max-width:730px){body{padding:0 5%}header{display:block;padding:12px 0 7px}.brand span{display:inline;margin-left:12px;font-size:12px}.brand b{font-size:27px}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:1px 5px}nav button{white-space:nowrap;font-size:13px;padding:6px 0;text-align:left}main{display:flex;flex-direction:column;gap:24px}#scenes{grid-template-columns:repeat(4,1fr);gap:1px 3px}.scene{display:block;text-align:center;letter-spacing:0;font-size:13px;padding:6px 0}.scene i,.scene .num{display:none}.heading{margin-bottom:13px}#patterns{grid-template-columns:1fr;gap:26px}.sample{aspect-ratio:2.2}textarea{height:300px}.guide h1{font-size:27px}.guide h2{font-size:21px}.guide{font-size:15px}.spec{grid-template-columns:47px 1fr}.guide ul,.guide ol{padding-left:22px}.swatch{font-size:11px}.pair{flex-wrap:wrap}.line{flex-wrap:wrap}}
+@media print{body{background:white;color:#111;padding:0}nav,button,.foot,.pane,aside,#toast{display:none}main,.guide{display:block}a,h1,.guide h2,.guide th,code,.muted,dt,small{color:#222}.guide blockquote,.guide th{background:#eee}.guide tr{break-inside:avoid}.guide{font-size:11pt}.guide table{font-size:9pt}.guide h2,.guide h3{break-after:avoid}.sample,.diagram svg{print-color-adjust:exact}}
+
+.guide pre{background:#211f1a;padding:12px 16px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.7;font-size:14px}
+.edit{margin-top:28px;background:#1e1c18;padding:24px 28px;border-top:1px solid #a88557}
+.edit h2{border:0;padding:0;margin:0;color:var(--ink)}
+.edit .muted{font-size:14px}
+#strip{display:flex;gap:3px;height:52px}
+#strip button{font:15px var(--mono);background:#3b4141;color:#eee6d6;min-width:32px;flex-basis:0;padding:0;border-bottom:3px solid transparent}
+#strip button:hover{background:#596565}
+#strip button.on{background:#e7b77c;color:#171411;border-color:#fff0cb}
+#durations{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:14px 0 0}
+#durations label{display:block;font:14px/1.4 var(--mono);color:var(--muted)}
+#durations input{padding:9px 6px;color:var(--ink);font:16px var(--mono);appearance:textfield}
+#durations input::-webkit-inner-spin-button{appearance:none}
+#durations input:invalid{border-color:#ff9871}
+#readout{margin-bottom:20px;border-bottom:1px solid var(--line)}
+#readout .spec{grid-template-columns:70px 1fr}
+#readout h3{margin:0 0 12px;color:var(--gold);font-size:18px}
+#getPlan{padding:10px 16px;font-size:14px}
+#getPlan:disabled{opacity:.5;cursor:not-allowed}
+#totalFrames{font-size:14px;color:var(--gold)}
+@media(max-width:730px){.edit{padding:17px 12px}.edit h2{font-size:20px}#durations{gap:5px}#durations label{font-size:12px}#durations input{font-size:15px}#readout .spec{grid-template-columns:48px 1fr;gap:5px}#getPlan{margin-top:10px;width:100%}.swatch{overflow-wrap:anywhere}.mode button{padding:8px 4px;font-size:13px}.actions button{padding:10px 5px}.pane{width:100%}}
+@media print{#strip,#durations,#getPlan,#undoCuts{display:none}}
+</style></head>
+<body><header><div class="brand"><b>沙丘</b><span>电影美术手册</span></div><nav id="nav" aria-label="手册章节"></nav></header>
+<div id="studio"><main><aside><div class="eyebrow">16 SCENES　/　场景选择</div><div id="scenes"></div></aside>
+<section><div class="eyebrow" id="index"></div><div class="heading"><h1 id="name"></h1><span class="muted" id="mood"></span></div>
+<div class="diagram" id="dia"></div><figcaption><span>原创构图示意</span><span id="src"></span></figcaption>
+<div class="pair" style="margin-bottom:9px"><label>参考色样</label><small>点色块复制 HEX　·　由暗至亮</small></div><div id="palette" class="palette"></div>
+<dl id="specs"></dl></section>
+<section class="pane"><div class="line"><h2>创作提示词</h2><button class="text" id="restore">恢复示例</button></div>
+<label for="theme">主题或产品</label><input id="theme" maxlength="120" autocomplete="off" placeholder="例如，潮汐档案馆">
+<label>用途</label><div class="mode" id="mode"></div>
+<div class="pair"><label for="prompt">可直接编辑</label><small>切换选项会重写草稿</small></div><textarea spellcheck="false" id="prompt"></textarea>
+<div class="actions"><button class="primary" id="copy">复制提示词</button><button class="down" id="save">保存文本 ↓</button></div>
+<div id="status" role="status"></div><small>本页在本地运行。选短视频可先写提示词，或到<a href="#production">分镜制片</a>调整五镜时长并导出 CSV。</small></section>
+</main>
+<section id="patterns"><div class="intro"><div class="eyebrow">REPEAT　/　图案</div><h2>可平铺的纹样</h2><p>每款单元 60 × 60 mm。亮框为当前建议。下载可编辑 SVG，底色与纹样分层。</p><button id="csv" class="text">下载 16 组色样与取样位置 ↓</button></div></section></div>
+<article class="guide" id="grammar" hidden><h1>美术与镜头 · 把电影拆成能重组的决定</h1>
+<p>按需读气候与场所、造型与尺度、光与摄影、人物、器物、图形、故障排查。片中案例的出处按主题列在 <a href="#sources">资料索引</a>。以下迁移方法均为本技能的设计建议。</p>
+<h2>1　从世界条件倒推造型</h2>
+<p>从一句冲突出发，找出最稀缺或最危险的东西。在远、中、近三种尺度上各找到一条证据。可约束通行路线、手的动作和材料损耗。新主题已有真实物理条件时，顺着它做。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>条件</th>
+<th>地貌与群体</th>
+<th>建筑与光</th>
+<th>贴近身体的证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>厄拉科斯的热、风和振动</td>
+<td>把沙海当海，岩地当靠岸点。人的路径绕岩走，队伍在岩后聚合</td>
+<td>城依山建。迎风斜墙、遮阳挑檐、深门洞、窄高窗。光先撞浅墙再入人脸</td>
+<td>关节能弯曲的密封衣，迎风面失光，背风褶处留砂，指关节有修补</td>
+</tr>
+<tr>
+<td>穴地的水与族群历史</td>
+<td>小入口转入大集会空间，凝水从高处引向低处，池旁留通路</td>
+<td>岩内减材，天窗、穿孔、反射池分配少量亮度。公用处密，私人处柔</td>
+<td>不同时期的凿痕深浅不同。杯沿和握处发亮，水位线有沉积。湿润出现得少</td>
+</tr>
+<tr>
+<td>卡拉丹的雨与离乡</td>
+<td>海雾遮掉远端，聚落顺坡走，近水远山水平展开</td>
+<td>圆窗、屏风、厚木与暗石，外景漫射，屋内吸光，门外留冷亮一线</td>
+<td>厚衣下垂，湿处加深，木台沿多年被手磨圆</td>
+</tr>
+<tr>
+<td>吉迪主星的工业控制</td>
+<td>队列精确重复，流线表皮包住统一生产的结构</td>
+<td>模压肋、空腔和大曲率黑面。人造光可有色，室外异质单色。不要把全城均匀去色</td>
+<td>极整齐接缝与局部覆灰，软硬材质借边缘反射区分</td>
+</tr>
+<tr>
+<td>凯坦与可展开的行宫</td>
+<td>前者以花园、水线和工艺传达从容，后者靠层台高差和轴线调度人</td>
+<td>凯坦用错开的孔洞与金属嵌缝，行宫用可折板、吊点、板缝投影</td>
+<td>只在扣合、封口或等级标记处留精密亮面。随身物和建筑共用折角</td>
+</tr>
+<tr>
+<td>新阿拉肯的统治与记忆</td>
+<td>高墙庇护行人也限制视野。把连续起伏的自然形变为标准屋顶</td>
+<td>向下指的悬体、逐渐收窄的通道、同心门框。只有少数人能看见大片绿色</td>
+<td>旧岩手刻改成陶板压印，重复的细小缺口暴露批量生产。手工痕可在私密处回归</td>
+</tr>
+<tr>
+<td>瓦拉赫九号星的谱系</td>
+<td>大小壳群环绕偏心空隙，群与群之间有连接</td>
+<td>外层卵形，内层从细胞间隙推演石刻。冷蓝通过薄膜、湿气与石面显现</td>
+<td>重叠薄纱、重复小结、脉络汇入某个扣点。去掉装饰后仍能读出网络</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>时代改变同一空间。</strong> 在旧城厚石上让黑壳从一条结构缝侵入，保留接缝、遮光和新旧两套老化程度。让住处从有掌痕的岩凿壁龛变为规格一致的陶板，再在床边补一个人手改动的角。只改一种材料，观众就能认出同一地点被谁改变过。</p>
+<p><strong>迁移到新题材。</strong> 先写功能同义物。沙暴可换成暴雨、雪幕、海雾或机器蒸汽。沙中巨物可换成驶近的列车、升降水坝或深海结构。小人影可换成检修梯、重复窗格、量杯刻度。香料造成的蓝眼特征可换成稀有矿物的一点反色。把原主题能被辨识的特征留在焦点上。</p>
+<h2>2　五种空间语法</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>画面要传达什么</th>
+<th>摆位与裁切</th>
+<th>成功的证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>巨物</td>
+<td>让大形越过一至两条画边，留半个截面或腹底。中景放尺度已知的部件，近处设反向斜线</td>
+<td>看不完整仍推知整体，投影在地面有去向。只放一个小人却看不出距离时，补中间尺度</td>
+</tr>
+<tr>
+<td>压迫</td>
+<td>顶板低压，门洞偏位，人物靠近阴阳交界。站在阴影里看向亮处</td>
+<td>出口很亮却难抵达。阴影前缘的厚度能画出来</td>
+</tr>
+<tr>
+<td>神圣与规训</td>
+<td>接近中轴，重复侧列逐级退后，步行距离长，目标体量小</td>
+<td>人的行动服从建筑。故意有一个空位或偏轴者打破秩序</td>
+</tr>
+<tr>
+<td>私密与脆弱</td>
+<td>让布、肩、门边在近处形成软遮挡。空出视线方向，背景只保留一处空间特征</td>
+<td>身份由皮肤、衣褶或手势承载。浅景深后仍知身处何地</td>
+</tr>
+<tr>
+<td>扰动与预感</td>
+<td>先画平静表面，再让一条局部形变违反原有节奏。巨物可以全程在画外</td>
+<td>只看砂纹、液面、索具、气息或反射即可推断力量的来源</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>可调构图起点。</strong> 先把画面缩到原宽高的 10% 看灰阶稿。大景可试主体人高为画高 2%–8%，中景叙事可到 15%–40%，代言人肖像可占大半画面。无人物时用脚手架、帆索、磨损把手或雨纹作参照。近处边缘最明确，中景有一处结构重复，远景明度靠向天空。日食与黑白硬光下可让远处保持剪影。若所有形都对称，把风、视线或行动方向放到一侧。</p>
+<h2>3　光、色、摄影质感</h2>
+<p><strong>先画光路。</strong> 光源 → 遮光体 → 受光面 → 反射物 → 影子终点。举例，狭缝让亮面停在地上，浅石反射托起暗侧下颌。尘雾只在斜光经过处显露。多道洞顶光应像来自同一片天。封闭空间可以有合理的局部灯或火，先分主次。</p>
+<ul>
+<li><strong>旱昼</strong>　把天空推近带粉尘的灰白，近沙比天浓，背坡不必蓝。需要层次时先看坡面的朝向与逆光边缘。热扰动宜在远地表小范围出现。</li>
+<li><strong>日食与夜</strong>　日食从光谱的改变推导棕红阴影和灼橙亮面，容许极少异色。夜袭让火成为局部曝光事件，别用橙色铺满黑场。安静月夜保住暗地形和一条冷边。</li>
+<li><strong>黑日与室内</strong>　先分白皮、深衣、硬壳、地、天五类明度，再模拟近红外的反常分离。普通素材去饱和只能模拟部分观感，无法恢复未采集的红外信息。跨门时把光色边界固定在门口和阴影上。</li>
+<li><strong>风化与光泽</strong>　石材大面漫反射，断口有短亮棱。粗布逆光显纤维，软垂丝料有宽而柔的明度带。模压壳面高光随曲率走，积尘会中断高光。金属光留在接触边、紧固件和划痕。材质先靠反射与折痕区别，再靠颜色。</li>
+<li><strong>调色顺序</strong>　先对齐同一物件的黑白位置、曝光和肤色，再选 <a href="#atlas">色样</a> 配大面积底色、次级材料与一点提示色。降低相互争夺的高饱和区，保留必要的绿植、眼色、信号色或品牌色。最后统一高光过渡、颗粒尺度与清晰度。单看暗部有没有两层以上，亮部能否分出雾和石。</li>
+<li><strong>摄影选择</strong>　下列为全画幅等效的设计起点。约 24–35 mm 靠近门槛表现纵深，注意边角人物变形。40–55 mm 接近观看者的平视体验，适合展示手与道具。75–135 mm 拉远机位后取近景，让背景关系靠近人物。先定机位距离和视线高度，再选镜头框景。低机位要看见腹底或檐口，高机位要揭示路线、队形或资源关系。</li>
+<li><strong>不同片章</strong>　第一部可借由远观与细触交替建立世界。第二部可用近距离主观感、异常天象、清晰颗粒和异质黑白区分场域。第三部可加强面貌与情绪、亲密镜头同纪念性空间的冲突。片章差异只给方向，别堆相机名、假黑边、过量光晕和统一褐色滤镜。</li>
+</ul>
+<h2>4　人物、服饰与表演</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>身份</th>
+<th>轮廓、层次、表面</th>
+<th>动作与近景</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>野外劳动者</td>
+<td>贴体内层导湿，肋侧有结构分区，膝肘留软褶，外层布挡风。装置有入口、走向和收束点</td>
+<td>顺风前倾，行走省力。围巾先压紧、末端后摆，汗尘集中在接触边</td>
+</tr>
+<tr>
+<td>旧家族与军职</td>
+<td>立领、整肩、垂直开合线，密织物或层叠护片。统一剪裁配一个磨旧扣件</td>
+<td>站定比动作更有分量。群像统一肩线和装备位置，差异留给穿旧程度</td>
+</tr>
+<tr>
+<td>仪式主持者</td>
+<td>头部轮廓先可辨。粗麻、罩纱、拼织、丝绒按身份挑选，重复线在面部留断口</td>
+<td>让面纱过滤光，眼睛或手成为唯一主动处。同一人可保留轮廓，以织物密度改变地位</td>
+</tr>
+<tr>
+<td>工业管理者</td>
+<td>圆润硬外壳与紧密内层，领肩连续，接缝少，反射不过曝</td>
+<td>整齐动作与柔软皮肤形成张力。颞侧一滴汗比额外机械件更可读</td>
+</tr>
+<tr>
+<td>宫廷人物</td>
+<td>建筑式头饰、轻薄叠层或高密织面，颜色靠近环境，只在小范围透光</td>
+<td>肢体受衣装约束，转头带动外层稍后落下。几何格栅可投到衣服上</td>
+</tr>
+</tbody>
+</table></div>
+<p>脸部保留眼下体积、唇纹、汗意和环境反光。若用户要异色眼，先给色域和明暗，再保留瞳孔、眼睑遮挡与湿润高光，避免自发光。让风向、疲劳和情绪改变站姿。群体由行动组织，朝拜、检修、撤离三种队形各有不同的间距和朝向。图腾与刻痕应从故事中的使用痕迹发展，避免用无关现实文字充作神秘装饰。</p>
+<h2>5　机械、生态与道具</h2>
+<ol>
+<li><strong>动词先行。</strong> 为设备选采集、过滤、折叠、悬吊、传递或封存。画出输入、作用点、排出和维修路径。翼机借昆虫的铰接与频率，载具借外骨骼分节，采集器借附着和抽取。抽象功能后换一种动物或植物，避免直接放大昆虫外形。</li>
+<li><strong>力与尺度。</strong> 主体可是一整块楔、球、壳、环或斜切筒。把细节收在载荷节点，机腹露一组可读的支承。悬浮靠地面阴影、沙被推开的方向和人群反应证明。大翼有扫掠空间，机械动作从枢轴发生。</li>
+<li><strong>看不见的生物。</strong> 先给介质反应，如局部砂面失稳、流纹合拢、微粒连续跳起。露出局部甲片或背部，近处颗粒短抛，远处尘幕慢沉。水下、雪地、麦田也能承载相同关系。</li>
+<li><strong>可握的物件。</strong> 同一比例画正面、侧面、四分之三视角，另需三面正投影时用正、侧、俯视。标清尺寸参照、连接数量、轴心、左右手、重量反馈和磨损位置。运动前后各留一个能辨认相同特征的姿态。</li>
+</ol>
+<h2>6　字体、符号、仪表</h2>
+<p>从地貌或制造工艺得到一组基本笔形。沙脊取非对称曲线与缺口，岩居取手指可达的弧槽，帝国取板缝、台阶和负形，工业取油滴点阵与肋条。给系列规定转角半径、粗细、开口方向和最小间隙。需要强调时，挑一处故意破例。</p>
+<p>中文标题保留关键交叉和口部，先排字再微调字距。拉开拉丁大写时检查字偶，标点和数字单独调。小字号保证字重，先试黑白缩略图。需要准确文案时保留独立可编辑文字层，生成底图可不含字。仪表应有物理载体、读数对象与观察者。可用陀螺环、点阵、刻线或有遮挡关系的立体投影。让信息受视角、景深与环境光约束。</p>
+<h2>7　快速修正</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>症状</th>
+<th>优先改一项</th>
+<th>如何复看</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>像沙漠旅游照</td>
+<td>让地形改变通行或遮光，增加近处遮挡</td>
+<td>人为什么走这条路？</td>
+</tr>
+<tr>
+<td>像游戏大厅</td>
+<td>删除均匀发光的装饰，指定一个真实采光口</td>
+<td>能沿墙追溯到光源吗？</td>
+</tr>
+<tr>
+<td>巨舰像玩具</td>
+<td>切掉远端，放一组重复的小尺度检修口，再画接地投影</td>
+<td>遮住人物还大吗？</td>
+</tr>
+<tr>
+<td>人脸像蜡，盔甲像塑料</td>
+<td>拉开皮肤、布、甲片的反射宽度，保留局部毛孔</td>
+<td>灰度下三种材质仍可分吗？</td>
+</tr>
+<tr>
+<td>画面像通用橙黑海报</td>
+<td>删掉无来历的圆日、飞鸟和居中英雄，换一套结构</td>
+<td>关掉色彩还有特定地点吗？</td>
+</tr>
+<tr>
+<td>元素都在却没有叙事</td>
+<td>选择一处违反秩序的细节，如重复护板间一块手工补片</td>
+<td>能从例外推回一个人的处境吗？</td>
+</tr>
+</tbody>
+</table></div></article>
+<article class="guide" id="atlas" hidden><h1>场景索引 · 16 组可切换的光色与结构</h1>
+<p>先按<strong>情绪和空间关系</strong>选一组，名字只用于定位。参考图来自《电影〈沙丘〉的太空史诗美学》的配图，混合概念图、剧照、设计提报与访谈选帧。标题旁是文档图片说明的简称。以下造型、运动、声音和修正方法均为创作转译，可用在现实题材。风格依据与访谈见 <a href="#sources">考据</a>。</p>
+<p><strong>色板读法</strong>　五色从暗至亮，代表取样区亮度分布，按需取两三档。它们没有固定面积权重。01 的暗部也偏亮，若要剪影可借 04 的深褐。11 的冷暗室需要窗外亮点时可另给一小块雾白。06 的微小水色、13 的局部宝石绿等叙事色可能不在亮度分位内，按情境单独决定。印刷请先转目标介质并打样。</p>
+<p><strong>选图速查</strong>　开阔 01／02／03，建筑 04／07／13，生活 05／14，静水 06／12，暗夜与工业 08／09／10，寒冷 11／15，机械 16。图案索引的“风、拱、阶”对应 <a href="#surfaces">三款矢量样板</a>。可从中换掉母题或重写形状。</p>
+<h2>01　沙海白昼 · 辽阔、无处藏身</h2>
+<p>图注「《邓肯抵达》概念图」　<code>#C09674</code>  <code>#D1AE8C</code>  <code>#D5CAB9</code>  <code>#DAD6CA</code>  <code>#DFDBCF</code></p>
+<ul>
+<li><strong>构图</strong>　白垩色天幕压低天际，远岩如岛，近处一条弯脊逆着行进方向切入。</li>
+<li><strong>用光</strong>　右上强日光被扬尘散开，背坡蓄暖，近岩的断口最清楚。</li>
+<li><strong>材料与图案</strong>　沙粉磨平迎风面，背坡存细纹。优先试「风」。</li>
+<li><strong>声画</strong>　风撕走脊线上一层薄沙，远处路标变淡。细砂擦过空管，远风持续。</li>
+<li><strong>纠偏</strong>　天空泛蓝或沙层都一样清楚时，让远岩靠近天色，重画背坡。</li>
+</ul>
+<h2>02　风暴前沿 · 危险将至</h2>
+<p>图注「沙暴」　<code>#3F291F</code>  <code>#674530</code>  <code>#80593B</code>  <code>#B89B80</code>  <code>#E9DCD1</code></p>
+<ul>
+<li><strong>构图</strong>　暗墙吃掉半边天，小型参照物靠近下沿，另一侧只留窄亮出口。</li>
+<li><strong>用光</strong>　透射的亮边先断在云腹，地面比天幕晚一步变暗。</li>
+<li><strong>材料与图案</strong>　细尘悬高，粗颗粒贴地滚动。优先试「风」。</li>
+<li><strong>声画</strong>　暗墙沿地形推近，最远一层先消失。远处低滚渐近，末尾吞没高频。</li>
+<li><strong>纠偏</strong>　烟像爆炸球时，铺平底边，把旋涡限制在前沿。</li>
+</ul>
+<h2>03　日食伏击 · 异常天象、戒备</h2>
+<p>图注「日食期间的伏击」　<code>#3A1409</code>  <code>#501E0F</code>  <code>#723016</code>  <code>#913916</code>  <code>#B74A15</code></p>
+<ul>
+<li><strong>构图</strong>　两道不相交的坡面托住一个孤立剪影，阻断正常地平线。</li>
+<li><strong>用光</strong>　日光失去大部分蓝绿，铜红中保留棕黑晶粒，最亮处只到灼橘。</li>
+<li><strong>材料与图案</strong>　氧化砂、深褐硬壳、薄面纱。优先试「风」。</li>
+<li><strong>声画</strong>　斜切的影界缓慢掠过目标。风被压低，只剩布料拍打。</li>
+<li><strong>纠偏</strong>　像浪漫落日时，删掉金边和蓝紫晚霞，收窄亮部。</li>
+</ul>
+<h2>04　旧城深檐 · 封闭、防御</h2>
+<p>图注「官邸庭院概念图」　<code>#140D04</code>  <code>#1B160A</code>  <code>#322B1E</code>  <code>#AB987A</code>  <code>#E5D9CB</code></p>
+<ul>
+<li><strong>构图</strong>　厚挑檐横压视野，第二重门洞错位，只从门的侧壁读出厚度。</li>
+<li><strong>用光</strong>　高处开缝，热白外光落在浅石上再反弹入暗面。</li>
+<li><strong>材料与图案</strong>　切岩大板、毛孔、门槛磨亮的窄带。优先试「阶」。</li>
+<li><strong>声画</strong>　暗门缓开，亮带沿门侧的厚度延伸。石面低摩擦接短回声。</li>
+<li><strong>纠偏</strong>　像薄纸布景时，露出门洞侧面与地面投影的转折。</li>
+</ul>
+<h2>05　穴地聚落 · 共同生活、记忆</h2>
+<p>图注「公共穹顶厅」　<code>#1B1815</code>  <code>#312B25</code>  <code>#634632</code>  <code>#A37B5A</code>  <code>#DABCA1</code></p>
+<ul>
+<li><strong>构图</strong>　狭入口转入穹顶，外围小龛大小不一，活动围绕一处空心。</li>
+<li><strong>用光</strong>　穿孔高窗破成疏密不等的亮斑，落在粗布和凿岩上。</li>
+<li><strong>材料与图案</strong>　赤褐手凿岩、烟熏边、修补麻布。优先试「拱」。</li>
+<li><strong>声画</strong>　一道帘边被穿堂风掀开又落回。近处织物摩擦，远处低声交谈。</li>
+<li><strong>纠偏</strong>　洞穴像酒店时，降低边缘整齐度，补一处反复修补的痕迹。</li>
+</ul>
+<h2>06　双池水殿 · 珍贵、守护</h2>
+<p>图注「水池边的柱廊概念图」　<code>#17120F</code>  <code>#2A1D14</code>  <code>#4E3520</code>  <code>#9C8B70</code>  <code>#EBE1CE</code></p>
+<ul>
+<li><strong>构图</strong>　截取偏心池沿和一组扇形石阶，用水面负形隔开两列柱脚。</li>
+<li><strong>用光</strong>　顶孔筛出骨白天光，低处深水只把碎光反到一根柱上。</li>
+<li><strong>材料与图案</strong>　石灰沉积、水线以下的暗石、磨平的台沿。优先试「拱」。</li>
+<li><strong>声画</strong>　一滴水把明亮倒影推成断弧。单滴落水后回声越过池面。</li>
+<li><strong>纠偏</strong>　蓝绿过艳时，压暗水底，把最亮的色交给反光。</li>
+</ul>
+<h2>07　帝国行宫 · 等级与仪式</h2>
+<p>图注「行宫内部」　<code>#161410</code>  <code>#27231D</code>  <code>#383229</code>  <code>#554E42</code>  <code>#BEB4A8</code></p>
+<ul>
+<li><strong>构图</strong>　层台逐级内收，中央高位留小块空白，规则支架暗示可折叠结构。</li>
+<li><strong>用光</strong>　屋顶板缝在地面形成相交的窄光带，阶面侧光逐层减弱。</li>
+<li><strong>材料与图案</strong>　深色消光合金、铰接缝、少量拉丝亮边。优先试「阶」。</li>
+<li><strong>声画</strong>　一排折板依次绷直，光带在止点合拢。索具张紧后一次沉闷锁止。</li>
+<li><strong>纠偏</strong>　像庆典舞台时，拿掉追光灯，借层高和长距离拉开地位。</li>
+</ul>
+<h2>08　夜袭余火 · 秩序破裂</h2>
+<p>图注「阿拉肯夜袭」　<code>#16120D</code>  <code>#1F160F</code>  <code>#302116</code>  <code>#5D4127</code>  <code>#EDA55C</code></p>
+<ul>
+<li><strong>构图</strong>　巨大暗体被烟层截断，地面散开三处不同亮度的余火。</li>
+<li><strong>用光</strong>　火源只照亮近侧烟底，背风区域仍保留暗阶。</li>
+<li><strong>材料与图案</strong>　焦砂、熏黑重甲、失光金属。优先试「风」。</li>
+<li><strong>声画</strong>　一股黑烟遮过远处最后一处亮口。远处闷响迟到，近处颗粒落下。</li>
+<li><strong>纠偏</strong>　像焰火秀时，去掉多余火点，用遮挡与声画时差表现距离。</li>
+</ul>
+<h2>09　吉迪内室 · 密闭、工业压迫</h2>
+<p>图注「哈克南家族的私人房间」　<code>#070F18</code>  <code>#111F2D</code>  <code>#273849</code>  <code>#52667C</code>  <code>#BFD5EA</code></p>
+<ul>
+<li><strong>构图</strong>　两侧连成一体的黑色肋壁向内翻卷，极亮出口偏离中心。</li>
+<li><strong>用光</strong>　冷白条形反光沿曲率滑行，背向光的黑面仍分三层。</li>
+<li><strong>材料与图案</strong>　覆尘黑色模压壳、圆角连续接缝、局部油膜。优先试「拱」。</li>
+<li><strong>声画</strong>　一圈活门沿肋骨收拢，反光随曲面缩短。空腔低鸣，阀门回弹。</li>
+<li><strong>纠偏</strong>　像铬制跑车时，加宽并压暗高光，打断一段积尘反射。</li>
+</ul>
+<h2>10　吉迪外场 · 公开审视、陌生感</h2>
+<p>图注「吉迪主星竞技场」　<code>#0D0D0C</code>  <code>#1D1D1D</code>  <code>#313130</code>  <code>#5D5D5B</code>  <code>#CFCFD1</code></p>
+<ul>
+<li><strong>构图</strong>　重复黑色看台压成水平密带，空场中只留一道有机弧线。</li>
+<li><strong>用光</strong>　室外呈红外摄影般的异质黑白，浅色表面苍白，深色织物和硬壳各自分层。</li>
+<li><strong>材料与图案</strong>　粉白细孔、黑壳、粗织带。优先试「拱」。</li>
+<li><strong>声画</strong>　高架遮棚的硬影扫过浅色场地。整齐脉冲突然让位给一声干摩擦。</li>
+<li><strong>纠偏</strong>　普通灰片感过重时，按材质重新分配明度，保留硬接触影。</li>
+</ul>
+<h2>11　卡拉丹雨岸 · 离乡、潮湿记忆</h2>
+<p>图注「冥想室」　<code>#0D0D0D</code>  <code>#131416</code>  <code>#1A1F22</code>  <code>#2F383B</code>  <code>#55646B</code></p>
+<ul>
+<li><strong>构图</strong>　暗色圆口切出狭长雨岸，前景旧木压住低处，海面只占一线。</li>
+<li><strong>用光</strong>　阴天漫射光从海侧进，湿石返出青灰细亮边。</li>
+<li><strong>材料与图案</strong>　深木、潮石、冷雾、旧织毯。优先试「拱」。</li>
+<li><strong>声画</strong>　雨痕顺弧窗下缘汇成一股。闷雨隔窗，木框轻响。</li>
+<li><strong>纠偏</strong>　像冷蓝滤镜时，木材恢复微暖，让潮湿只出现在受雨面。</li>
+</ul>
+<h2>12　凯坦庭院 · 礼制、精密与距离</h2>
+<p>图注「伊勒琅公主的办公室」　<code>#242016</code>  <code>#4F4A3E</code>  <code>#746B57</code>  <code>#BEB5A1</code>  <code>#FBF5EA</code></p>
+<ul>
+<li><strong>构图</strong>　以一大一小的圆缺和错层墙框出斜向庭院，给轴线留一次偏转。</li>
+<li><strong>用光</strong>　中性日光经浅石与静水二次反射，细铜缝短暂发亮。</li>
+<li><strong>材料与图案</strong>　细骨料混凝土、旧铜条、皮革与少量绿植。优先试「阶」。</li>
+<li><strong>声画</strong>　水面反光掠过金属嵌缝。衣料短擦，水声藏在远处。</li>
+<li><strong>纠偏</strong>　像金色豪宅时，撤掉大片金色面，只在交接处保留铜线。</li>
+</ul>
+<h2>13　新城宫轴 · 权力、被注视</h2>
+<p>图注「迷宫入口」　<code>#0C0B0B</code>  <code>#302414</code>  <code>#453729</code>  <code>#7B6957</code>  <code>#D8D1CD</code></p>
+<ul>
+<li><strong>构图</strong>　外倾高墙夹出渐窄通道，悬空的下缘指向远端小开口。</li>
+<li><strong>用光</strong>　一线顶部日光与地面亮缝前后对齐，墙面明度向深处递减。</li>
+<li><strong>材料与图案</strong>　整片砌石、压印陶板、克制的金属格栅。优先试「阶」。</li>
+<li><strong>声画</strong>　侧墙的阴影沿通道收窄，出口仍在原处。脚步的回声越走越短。</li>
+<li><strong>纠偏</strong>　只有宏大而无压力时，拉长通路，把可进入区域缩到末端。</li>
+</ul>
+<h2>14　岩居家室 · 亲密、庇护</h2>
+<p>图注「契妮家族的猎屋访谈选帧」　<code>#0F0F11</code>  <code>#1E1412</code>  <code>#3A1F15</code>  <code>#7F6745</code>  <code>#E2DED5</code></p>
+<ul>
+<li><strong>构图</strong>　岩层圆转包住低矮座台，洞外只有一小片过亮的天空。</li>
+<li><strong>用光</strong>　温暖顶光沿弯角二次回填，窗下亮，床边暗。</li>
+<li><strong>材料与图案</strong>　同岩凿出的家具、掌痕、褪色赭布。优先试「拱」。</li>
+<li><strong>声画</strong>　吊起的织物轻拂石沿，露出一段旧刻痕。近处一口气，陶器轻碰。</li>
+<li><strong>纠偏</strong>　像空展厅时，把边角磨圆，在手能够到的地方留岁月痕迹。</li>
+</ul>
+<h2>15　瓦拉赫冰蓝 · 秘密、繁衍</h2>
+<p>图注「圣母莫希阿姆的办公室」　<code>#050D15</code>  <code>#073555</code>  <code>#155472</code>  <code>#8C9BA8</code>  <code>#CAD6E3</code></p>
+<ul>
+<li><strong>构图</strong>　高低不一的卵壳群围绕偏心腔室，局部刻痕由细胞分裂的间隙生长。</li>
+<li><strong>用光</strong>　冰蓝散射光包住外轮廓，缝内不透光，浅色集中在薄壁边。</li>
+<li><strong>材料与图案</strong>　深蓝石、霜化半透膜、凹刻细脉。优先试「拱」。</li>
+<li><strong>声画</strong>　冷雾绕过一枚壳体，慢慢显出下一枚。密室气鸣，近处一次气阀轻颤。</li>
+<li><strong>纠偏</strong>　像深海霓虹时，去掉发光描边，让蓝色来自介质的透射。</li>
+</ul>
+<h2>16　浮力工场 · 漂浮中的重量</h2>
+<p>图注「气囊式采集设备」　<code>#524538</code>  <code>#756858</code>  <code>#D9CABB</code>  <code>#ECDACE</code>  <code>#F4E3D6</code></p>
+<ul>
+<li><strong>构图</strong>　气囊大弧超出画顶，数根系索汇到低垂的小载荷，重心明确。</li>
+<li><strong>用光</strong>　逆光穿过旧织膜，支架与吊舱近乎实黑。</li>
+<li><strong>材料与图案</strong>　褪色织膜、分节承力环、被磨白的绳结。优先试「风」。</li>
+<li><strong>声画</strong>　横风推偏囊体，绷紧的绳索稍后带动载荷。布膜绷响，扣件随后一声轻碰。</li>
+<li><strong>纠偏</strong>　设备像气球玩具时，补载荷和线绳受力，再加一层远处尘幕。</li>
+</ul>
+<h2>色样如何复查</h2>
+<p><a href="#studio" data-file="csv">色样表</a> 记录 OOXML 压缩包 word/media/ 下的文件名及裁取位置。左上为原点，四列小数依次乘原图宽、高、宽、高，取整得到左、上、右、下边界，右下不含。选区尽量绕开提报页上的标题、黑框和插图。将嵌入图解码为 8 位 RGB，按常用显示 RGB 理解，直接用 0.2126 R + 0.7152 G + 0.0722 B 对编码值稳定排序。在第 5、25、50、80、97 百分位各取前后一个百分点，在带内对三通道分别取中位数并四舍五入到整数，转为 HEX。此法用于比较视觉明暗，不计算物理光强。嵌图经过压缩、制作排版或二次拍摄，不能据此还原摄影曝光、母版色域、LUT 或官方标准色。</p>
+</article>
+<article class="guide" id="surfaces" hidden><h1>从手机到实物</h1>
+<p>终点是可用的图。接单先核对比例、使用界面、文字和生产方式。下列比例均为试排值。坐标原点在画布左上，x 向右，y 向下，单位为画幅百分比。</p>
+<h2>1　锁屏、主屏、动态屏保</h2>
+<p><strong>先取设备原生像素。</strong> 未给机型时可先做 1440 × 3120（9∶19.5），注明可重构到目标尺寸。上下区域采用实际锁屏截图校准。缺截图时可临时让顶部约 30% 低细节、底部约 12% 不放关键物，左右各留约 6% 的裁切余地。时钟、通知、挖孔、组件和底部按钮随机型与设置变化，没有全机型安全区。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>用法</th>
+<th>构图坐标起点</th>
+<th>检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>环境锁屏</td>
+<td>上段留低频雾或受光石面。巨大暗形从侧边进入 y=34%–64%。参照点在 x=32%、y=73%，近脊绕过它</td>
+<td>若系统白字压亮天，先降低顶部明度或另给深版。放大裁切后关键边仍在</td>
+</tr>
+<tr>
+<td>无人抽象</td>
+<td>一条粗弧超出右缘，反向的细亮缝落在 x=40%、y=54%–75%。上下由同色大面延续</td>
+<td>缩小后只有一道主边。取消刻意像图标的点阵</td>
+</tr>
+<tr>
+<td>肖像锁屏</td>
+<td>眼神落在 y=42%–54%，头饰尽量避开时钟，肩线在下段形成稳定底座</td>
+<td>给时间、通知和主体各留独立层次。发丝、眼睛、品牌标志不被遮</td>
+</tr>
+<tr>
+<td>主屏伴图</td>
+<td>复用锁屏的光向与底色。移走小人和细节，把亮缝推到边侧，中央减对比</td>
+<td>叠一页图标和小字看一眼。别用全屏模糊掩盖喧闹构图</td>
+</tr>
+<tr>
+<td>动态屏保</td>
+<td>保持大体块静止，给下半部一处光、薄雾、织物或沙流的微动</td>
+<td>循环方法见 <a href="#motion">运动与声音</a>。确认平台实际接受的格式，再决定交付容器</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>横转竖。</strong> 把横画左、中、右的关系重排为远景在上、中景压侧、近景托底。不要拉长原图。先做无字净图，再叠参考界面核验，交付时移除模拟界面。可另交预览。系统时间、图标、黑色机身框不烘焙进底图。暗版单独调整灰阶，保住至少两层暗面。导出通常用 sRGB PNG 或高质量 JPEG，复查尺寸、色带、噪点和真正的满幅范围。</p>
+<h2>2　海报、物料、产品与社媒</h2>
+<ul>
+<li><strong>概念海报</strong>　明确观看距离。远看用一大一小两形，近看才发现第三条证据。主标题顺负形或建筑缝排，副信息依主标题的一条边对齐。片名感来自笔形亲缘和空间节奏。人物宣传可放大面孔，保留身后光源和地貌层。</li>
+<li><strong>产品主图</strong>　先锁轮廓、材质、商标、配色与字面。用基座、阴影、背景开口和局部反射建立尺度，保持真实接触面和可辨识包装。用户提供产品图时优先保真合成。把概念提案、实拍效果图和可生产展开稿分开。</li>
+<li><strong>包装与印刷件</strong>　先看正面、侧脊、背标、折口。正面一处母题，侧面接续纹带，背标给真实信息留底。把字、连续底纹、特殊工艺、刀线各自分层。刀模、出血、分色、最小线宽、套准和 ICC 以供应商为准。缺参数先出比例稿，勿标作印厂定稿。</li>
+<li><strong>布、丝巾、织带</strong>　考虑裁片接缝与折叠。包身用疏纹，窄带用单向边饰，丝巾保留角花与中心之间的空区。先折成实用尺寸看主形会不会被折断。刺绣与提花先试样，合并过小的孔洞。</li>
+<li><strong>手机壳与小物</strong>　以摄像头、挂孔、弯边为遮罩，绕开功能区。把一条结构缝延伸到侧边，压纹只在手会摸到的区域出现。小尺寸先删线再考虑缩小。</li>
+<li><strong>系列变体</strong>　例如同一新品的竖海报、方形封面、横幅，保留同一缺口角度和主光方向。竖幅让结构悬压，方幅裁到开口，横幅延展一侧用于文案。分别重排，不硬裁。</li>
+</ul>
+<h2>3　把环境变成可平铺的图案</h2>
+<p>先选一个动作，例如挡风、集水、折叠、筛光、封印。去掉空间透视，剩下主轮廓、次节奏和一处负形。纯黑白先判读，再指定底材、主墨和可选工艺。以触感表达身份，手刻有轻微误差，模压单元重复同一缺口，权力符号轴线严整。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th>结构与用法</th>
+<th>原始 60 mm 单元的局部尺寸</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a data-file="0" href="#studio">风切沙脊</a></td>
+<td>上下两行已错开半格，左右贯通，横竖直铺。适合围巾、包纸、宽腰封</td>
+<td>细描边 0.7 mm，尖端会更细</td>
+</tr>
+<tr>
+<td><a data-file="1" href="#studio">岩拱集水</a></td>
+<td>六条弧槽在右侧错开，深底反白。可单独抽出作压凹、封签，成组作暗纹</td>
+<td>圆端描边 1.1 mm，关注开口与中间留白</td>
+</tr>
+<tr>
+<td><a data-file="2" href="#studio">折阶光缝</a></td>
+<td>阶影互转 180°，中心以空隙形成亮缝。适合硬盒、书封、织带</td>
+<td>竖缝 2.0 mm，横缝 1.6 mm，阶影为填充路径</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>改色与改尺寸。</strong> 每款为 600 × 600 的 SVG 坐标，60 × 60 mm，原配色为炭褐 <code>#28241F</code>、砂米 <code>#DCC7A2</code>。背景为 <code>ground</code>，纹样为 <code>ink</code>。改色时同步替换内部相同的 fill、stroke，保留 none。单墨印刷可移除背景，以材料本色留白，需反白的地方做镂空。等比缩放为 30 mm 时上述尺寸减半。尖端、交角和反白缝需另查最小可生产尺寸。交厂前按要求扩展描边、合并同色轮廓、定义专色或转换颜色并打样。</p>
+<p><strong>重构新单元。</strong> 设单元宽 W、高 H。任何穿越左边的路径都要在右边有平移 W 的对应部分，上下同理，角部同时补两个方向。相交曲线在接缝两侧的斜率、宽度与颜色相同。半落位可用相邻行错开 W/2，做成两行高的直铺单元，别再叠加一次偏移。</p>
+<p><strong>交付与验证。</strong> 用户要文件时给单元源文件和 3×3 平铺预览，必要时补实物比例图。只要方案时给可重建的尺寸、路径或比例及打样步骤。预览外侧和内部都看，先缩小查棋盘感、意外斜带和摩尔纹，再放大看十字交点、截断线和细白缝。将单元循环平移半宽半高，把旧接缝移到中间检查。需要位图时按成品实际毫米数 ÷ 25.4 × 目标 ppi 计算像素，避免把位图嵌入 SVG 冒充矢量。</p>
+<h2>4　可复制的写法</h2>
+<p><strong>图像。</strong> 把「主体必须保留的特征，空间如何约束主体，前中后景各一形，光的来源与落点，材料受力或使用痕迹，颜色主次，画幅与文案空区，局部禁项」写成一小段自然语言。模型不懂百分比时改成“钟面下方一掌、在下三分之一交界处”等位置描述，最后靠实际裁图复核。</p>
+<p><strong>图案。</strong> 写清「用途与实际尺度，形状从何而来，单元与重复方式，线面关系，颜色数与工艺，高风险接缝，所需文件」。需要落地生产时重建几何路径，不能仅凭图像生成时的一句“无缝”作保证。</p></article>
+<article class="guide" id="motion" hidden><h1>动态屏保、视频与声音</h1>
+<p>先选时长、观看平台、画幅、声音和叙事目标。若用户要短片方案，交付时间表、关键帧描述、每镜动作与声音、衔接依据和必要的生成词。要成片时，按可用工具实际制作并播放复核。锁屏接口参见 <a href="#surfaces">平面交付</a>。制作手法来源见 <a href="#sources">资料索引</a>。</p>
+<p>多镜委托可参考 <a href="#production">雾港五镜表与制片流程</a>，先定揭示时点和道具的起止状态，再分配时长。</p>
+<h2>1　先让静帧能剪在一起</h2>
+<ul>
+<li>用一句话写出变化。如「观众先以为塔在静止，最后发现它正在呼吸」。为变化设置<strong>征兆、作用、余波</strong>，短镜头可以只承担其中一段。</li>
+<li>每场写一张连续性记录。包含场景编号、天候和时间、光源方位、阴影方向、风向、视线轴、人物起止站位、手中物、衣物层次、道具辨识点、损伤状态、输出比例。跨场允许改变，写明改变的事件。画一张简易俯视图防止反打时颠倒世界方向。</li>
+<li>先筛少量黑白小稿，再选最能说明关系的首帧。重要人物补脸与全身，重要道具用无透视歧义的中性背景多视角，标出枢轴与开合状态。可附锁定首尾帧，按工具实际支持的参考输入操作。对运动幅度最大的中间姿态也要检查。</li>
+<li>同一条生成镜头优先保留一个主动作。可有动因、惯性和环境反应。复杂动作用遮挡、落地、目光或声响接到下一镜。实拍或长镜头可有多个节拍，每个节拍都要改变观众知道的信息。</li>
+</ul>
+<h2>2　按成片类型组织时间</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>可改的结构</th>
+<th>关键校验</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4–8 秒循环</td>
+<td>固定地平线，结构静止。雾带沿风向平移一个周期，或一块张紧织膜缓慢起伏</td>
+<td>起止位置、速度、亮度、焦点、粒子密度一致。连续播三轮。无声仍成立</td>
+</tr>
+<tr>
+<td>6–10 秒单镜</td>
+<td>表面安静 → 细节异常 → 重量传到周围物质 → 镜头迟一步才跟上</td>
+<td>一个动作有起止，粒子跟随正确。相机不抢动作</td>
+</tr>
+<tr>
+<td>12–15 秒竖片</td>
+<td>建立地点 → 切到可触摸的局部 → 主事件 → 回到变化后的地点</td>
+<td>小屏上每镜一眼能认出尺度。首镜和尾镜有差异</td>
+</tr>
+<tr>
+<td>30–60 秒产品或预告</td>
+<td>建立规则 → 以手或装置展示功能 → 打破规则 → 留给后果与品牌</td>
+<td>用一个重复母题串场。产品轮廓、色和字面一致。标题有独立读完的时间</td>
+</tr>
+<tr>
+<td>多场叙事</td>
+<td>各场绑定一种资源、一种声音、一个视角。转换地点时保留上一场的一道形或一段声音，再改变含义</td>
+<td>近景与远景互为答案。高潮处缩短或拉长镜头都要有心理依据，留出呼吸</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>做无缝循环。</strong> 以 6 秒、24 fps 为例，导出 144 帧，编号 0–143。用 t=i/144 计算周期，假想第 144 帧与第 0 帧同相位，不重复输出端点。轻摆可用 sin(2πt)，雾流用无缝纹理平移一个周期或多层交叠复位。不要倒放砂砾落地、足迹或烟尘扩散。若以动态壁纸交付，另留静态封面，容器随目标设备确认。</p>
+<h2>3　镜头与物理</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>视点</th>
+<th>方法</th>
+<th>可见反应</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>旁观环境</td>
+<td>固定远景或几乎察觉不到的横移。让边缘先发生变化</td>
+<td>巨物没入画，影子已经压过地标。近景相对位移大于远景</td>
+</tr>
+<tr>
+<td>跟随人物</td>
+<td>相机靠近肩部或视线高度。加速度来自人走停与地面变化</td>
+<td>重心先转移，脚压实后衣摆才赶上。人物看见目标后才切主观</td>
+</tr>
+<tr>
+<td>面对权力</td>
+<td>正向缓进，越过一重门才显出第二重。保留边柱作视差</td>
+<td>侧列后退，目标增长缓慢，路程感增加</td>
+</tr>
+<tr>
+<td>感知异常</td>
+<td>让一处眩光、反射或声音提前抵达。短暂插入物件的另一种状态</td>
+<td>每次重复只变距离、长度或含义，回到现实用同一姿态定位</td>
+</tr>
+<tr>
+<td>贴近机械</td>
+<td>把镜头放在支承点附近，锁住主轴，看接缝开合</td>
+<td>先受力后位移，先停止后余震。灰尘和索具提供第二层时间</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>逐镜表字段。</strong> 镜号、入点至出点、画幅内关系、起始帧、主要动词与阻力、机位与轨迹、结束帧、前后衔接、环境声与近声、连续性风险。镜长求和等于委托总长，转场重叠只算一次。生成词按镜头分开，描述发生在谁身上、哪个点固定、力往哪里去、何时停下、相机如何响应。对模型不支持的参数不写伪指令。</p>
+<h2>4　声音与剪辑</h2>
+<ul>
+<li><strong>距离</strong>　远层用压力、风或空间底噪，中层用设备运行与群体活动，近层用布、砂、气息和金属触点。每个地点先选一种辨识度高的材质声。轮换谁在前，避免三层一直铺满。</li>
+<li><strong>看不见的力量</strong>　近处微小颗粒率先振动，中距的结构开始摩擦，远处巨大的声响稍后才显露。能听见介质受到什么作用，比叠一个通用低频更明确。小扬声器需保留中频摩擦与短起音。</li>
+<li><strong>主观转换</strong>　视角由外入内时逐步抽掉环境底声，保留一口气或贴耳细响。回到现实让空间尾音重新变长。重击前可短暂稀疏，按表演落点调长度，整段不必全静音。</li>
+<li><strong>配乐</strong>　写原创短动机，选气声、弓弦摩擦、低音持续音或人声质感之一。公开仪式加宽音域和重复，私密段只留独奏与呼吸。环境声可以接管节拍，避免旋律和动作同时争夺前景。</li>
+<li><strong>剪辑</strong>　让目光引出下一镜，让上一镜的回声留在下一处空间，或在一次机械止动后切到绝对稳定的构图。需要断裂感时在声画同一点切走。长镜内写出两次信息变化，例如先失去远风再出现地面波纹。先静音看因果，再闭眼听视点。</li>
+</ul>
+<h2>5　后期与验收</h2>
+<ol>
+<li><strong>几何。</strong> 对完整画面检查首、中、末与遮挡前后，另在约 25%、50%、75% 处抽看上下左右黑边。判断暗建筑、渐暗转场与意外固定黑条的区别。需满幅时先重构，再考虑等比放大移动。对目标 W×H 和有效图 w×h，最小铺满倍率为 max(W/w,H/h)。若损及手、眼、文案或产品，选更合适的源图。尊重有意保留的画幅。</li>
+<li><strong>连续。</strong> 看相邻两镜的沙、肤色、同一面墙，校正白平衡和亮度后再统一颗粒，按输出色彩空间转换并标记。SDR 可用合适的 Rec.709 流程。只改标签无法完成色彩转换。检查雾层断带、暗部压死、高光闪烁、对焦抽动和变速重影。</li>
+<li><strong>动作。</strong> 道具变形回到多角度参照和抓握关键帧，足部滑动先校正重心和接地，脸崩先减运动模糊或重新构图，动作跳变先拆意图，别靠插帧隐去结构错误。颗粒穿墙先修遮挡和风场。</li>
+<li><strong>混音。</strong> 按目标平台核对综合响度、真峰值、动态范围。先处理冲突和刺耳片段再测量。耳机、手机外放、单声道各听一遍，留意低频消失与对白可懂度。若未实际试听，写明待听项。广播和网络交付区分见 <a href="#sources">技术核对</a>。</li>
+<li><strong>发布版本。</strong> 有封面位时单独输出。信息流可让首帧可读，叙事可以从黑场开始。字幕与准确标识在后期独立排版。拼接前核对流结构、编码配置、帧率、时间基、分辨率、像素格式与音频参数。不能只看头信息长度。导出后读回时长、帧数和声画起止，播放所有剪点，确认循环或尾音。只有实际完成过的检查才能标为已通过。</li>
+</ol>
+</article>
+<article class="guide" id="production" hidden><h1>分镜与制片 · 雾港放行</h1>
+<p>有人推动一枚手掌宽的铜闩，远处的一整面墙随之升起。观众到这时才知道那是港口的闸门。这个例子把尺度、声音和道具连续性放进同一张 <a href="#production" data-fog="base">五镜拍摄表</a>。故事与时长都可以改。</p>
+
+<section class="edit" aria-label="调整雾港放行分镜时长（单位为帧）">
+ <div class="eyebrow">EDIT　/　雾港放行　·　24 FPS</div>
+ <div class="line"><h2>试剪五个镜头</h2><button class="text" id="undoCuts">恢复原镜长</button></div>
+ <p class="muted">点选镜号查看画面和声音。修改下方帧数，入点和出点随之更新。下文的示例保留原始时长。</p>
+ <div id="strip" role="group" aria-label="选择镜头"></div>
+ <div id="durations"></div>
+ <div id="readout" aria-live="polite"></div>
+ <div class="pair"><span id="totalFrames" role="status"></span><button id="getPlan" class="primary">导出当前分镜 CSV ↓</button></div>
+</section>
+<h2>1　决定观众何时看懂</h2>
+<p>先写一句「开头以为……，结尾才知道……」。每镜只增加一条能推翻旧判断的证据。选择能改变判断的镜头，省去功能重复的角度。锁屏、包装或单张海报只取其中一刻。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>画面任务</th>
+<th>先画什么</th>
+<th>观众凭什么看懂</th>
+<th>切走的理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>藏住全貌</td>
+<td>画两三块明暗，留一条能通行的路。让巨物的一条边伸出画框</td>
+<td>观众知道视线往哪里去，还不知道物体多大</td>
+<td>一件熟悉的小物进入阴影</td>
+</tr>
+<tr>
+<td>给出尺度</td>
+<td>加一件中等大小的物件，把小物体和巨构连起来</td>
+<td>近柱从画面滑过，远墙几乎不动。手推车与爬梯有共同落脚点</td>
+<td>两个尺度在同一位置相遇</td>
+</tr>
+<tr>
+<td>切到身体</td>
+<td>用手指、扣件或鞋底说明阻力</td>
+<td>先压紧，再克服阻力。声音在接触点变近</td>
+<td>动作到达止点，引出结果</td>
+</tr>
+<tr>
+<td>显露用途</td>
+<td>维持机位，先改变缝隙、影子或反光</td>
+<td>固定的梯子和移动的门扇彼此分离，观众才认出结构</td>
+<td>运动停止，介质仍有惯性</td>
+</tr>
+<tr>
+<td>让变化留下</td>
+<td>回到前面用过的视点，只保留一处新证据</td>
+<td>即使主体离开，观众也能在同一位置读到前后差异</td>
+<td>尾迹消散，或新动作开始</td>
+</tr>
+</tbody>
+</table></div>
+<p>画小稿时在每格下面写下<strong>要等多久、画外是什么、哪种声音消失</strong>。如果大面积留白在等一条船，先在边缘给出水纹方向。若删掉半秒仍读得懂，节奏可以收紧。若刚看出车轮就切走，把时间还给辨认动作。特写可以让手占满画面，不给所有景别套用同一人物比例。</p>
+<p><strong>两种试剪。</strong> A 版保留第二镜的横移，观众在开门前知道建筑的尺度。B 版直接从小车切到手，把省下的时间留给开门，观众会更晚发现墙有多大。给首次观看的人静音看两版，问「哪一刻认出了闸门，凭什么」。按想要的揭示时点选版。未实际试映时，把判断写成预期。</p>
+<h2>2　先定道具，再做关键帧</h2>
+<p>用一个能持续辨认的道具做场记。换题材时沿用这一组问题，替换物体与因果。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>登记项</th>
+<th>雾港拍摄卡</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>场地与方位</td>
+<td>海在闸外，机位沿内港堤岸布置。车和船在画面内均向右。固定爬梯在左岸，闸门只上下运动</td>
+</tr>
+<tr>
+<td>光与材料</td>
+<td>取场景 11 的冷灰层次。左侧海天反光照湿石，只在铜闩磨损处留一笔暖色。雾隐藏墙顶，门下水滴接住亮线</td>
+</tr>
+<tr>
+<td>H7 铜闩</td>
+<td>一掌宽的横向滑块，上沿三道凹槽，底座右下角一处缺口。滑块向右走，底座不动。手套始终为深灰粗织物</td>
+</tr>
+<tr>
+<td>形态变化</td>
+<td>左止点为闭锁，过中间卡点后到右止点。第三镜完成操作，第四镜只展示远端后果。道具离开画面仍记录最后状态</td>
+</tr>
+<tr>
+<td>人物与群体</td>
+<td>右手使用闩。若增加工人，用同一肩线、接缝和扣具区分岗位，只在编号、磨损和站姿上变化。没有人物需求就用检修车定尺度</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>可以直接用的道具参考图提示词</strong></p>
+<blockquote>
+<p>在均匀灰底上绘制同一件港口控制闩的正视、右视和俯视图。三个视图采用同一比例的平行投影并对齐基线。深色铸铁长底座，右下角削掉一小角。黄铜滑块位于左止点，上沿三道等距凹槽，滑块左肩被拇指磨亮。右视可见滑块高于导轨，俯视能看清向右的行程。柔光，无手、无场景、无文字。另做一幅正视图，仅将滑块移动到右止点，其余部件的位置和磨痕完全相同。</p>
+</blockquote>
+<p>先看三个视角能否解释同一处缺口。分别保存核准的闭锁、放行两张参考。近景再用中间姿态试一次遮挡，检查手指接触、导轨朝向和受力点。模型只能接收一张参考图时，提交当前镜头对应的单视角。若设备需要读数，让刻度沿真实行程出现，借遮光片或投影显示状态，准确数字留给后期排版。</p>
+<h2>3　把表变成可拍的镜头</h2>
+<p>原例为 9∶16、15 秒、24 fps。以下分段含入帧、止于出帧之前。最后一帧编号 359。详见 <a href="#production" data-fog="base">可编辑 CSV</a>。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>秒</th>
+<th>帧区间</th>
+<th>画面变化</th>
+<th>声音与剪接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–3</td>
+<td>[0, 72)</td>
+<td>检修车驶出墙影，雾中还看不出墙顶</td>
+<td>轮轴摩擦浮出浪声</td>
+</tr>
+<tr>
+<td>3–5.5</td>
+<td>[72, 132)</td>
+<td>横移越过近柱，白线露出爬梯的横档</td>
+<td>借立柱遮挡压低海浪，金属声提前出现</td>
+</tr>
+<tr>
+<td>5.5–7.5</td>
+<td>[132, 180)</td>
+<td>右手将 H7 从左推至右，底座固定</td>
+<td>摩擦变近，卡响延续至下一镜</td>
+</tr>
+<tr>
+<td>7.5–12</td>
+<td>[180, 288)</td>
+<td>门扇上升，固定梯与门下海光同时可见</td>
+<td>索轮先响，门缝开后恢复浪声</td>
+</tr>
+<tr>
+<td>12–15</td>
+<td>[288, 360)</td>
+<td>回到开场位置，船通过，水面留下尾迹</td>
+<td>马达退远，岸边水滴收尾</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>第三镜的独立生成词</strong></p>
+<blockquote>
+<p>竖幅 9∶16，连续两秒，固定特写。画幅下半部是一条水平铸铁导轨，右下缺角始终露出。滑块在最左端，三道槽纹朝上。左侧冷天光只照亮被磨亮的铜肩。深灰手套的右拇指先压紧铜肩，向画面右侧推，越过中部卡点时略顿，到右端停止并保持接触。底座不动，手指不穿过金属。只听布料擦过铜面，止点发出一声卡响。机位不变，画面内没有剪切或文字。</p>
+</blockquote>
+<p>做多镜委托时，给每镜一段可独立使用的定稿，重复必要的方向、外观和姿态。另列参考文件与版本。镜头中段若换手，先把卡点前后拆成可核对的姿态。只改出错的姿态或遮挡，保留核准的尾帧。</p>
+<h2>4　同一母题如何跨媒介</h2>
+<ul>
+<li><strong>锁屏</strong>取第四镜将开未开的一刻。将雾推到画顶，钟面下方露出黑墙，最亮的门缝留在下三分之一。把梯子与检修车一起留下。</li>
+<li><strong>海报</strong>取第五镜。让拖船跨过光与影的边界，标题落在黑墙上。试一次遮住拖船，若门缝瞬间变成装饰线，就保留船。</li>
+<li><strong>纸盒</strong>把闸门开口对准盒盖与盒身的接缝。沿侧脊压出三条浅凹槽，让手摸到 H7。底纸露成一线海光。展开后检查开口两端在折线处是否相接。</li>
+<li><strong>循环壁纸</strong>冻结门扇与船，只让反光在缝内往复。保留同一方向的风，避免倒放滴水。叙事片的最后一镜不直接接回闭门首帧。</li>
+</ul>
+<h2>5　逐镜复核与交付</h2>
+<p><strong>先查计划。</strong> 分镜校验脚本（<code>production_check.py</code>） 使用 Python 3.9 以上版本的标准库。在技能目录运行以下命令。去掉 <code>--markdown</code> 及其文件名即可只检查，导出时使用新的文件名。</p>
+<pre><code class="language-sh">python scripts/production_check.py assets/fog-harbor.csv --fps 24 --seconds 15 --markdown harbor.md
+</code></pre>
+<p>用 UTF-8 保存 CSV，保留列名和顺序。镜号从 1 起，首帧为 0，<code>out_frame</code> 等于下一镜 <code>in_frame</code>。全表跟踪同一个 <code>asset</code>，上一行的 <code>state_out</code> 与下一行的 <code>state_in</code> 逐字相同。镜外仍填状态，不知道时先核对。无声镜的 <code>sound</code> 写「无声」，末镜的 <code>cut</code> 写结束方式。脚本适用于整数帧率、单轨硬切。叠化版先折算为成片时间线，多道具另附场记。脚本只比对状态字段，无法识别首尾帧的描述是否与状态相符。把每镜的连续性风险和对照位置写在随附方案里，保留 CSV 的 13 列结构。</p>
+<p><strong>再看样片。</strong> 找到第一处破绽，记镜号和时间。先静音看力的方向，再只听远近，最后同步看。用 视频检查脚本（<code>review_video.py</code>） 对本地样片做只读检查，需要 FFmpeg。工具不可用时按 <a href="#motion">运动与声音</a> 手工核对，标明没有实际测量的项目。</p>
+<pre><code class="language-sh">python scripts/review_video.py &quot;harbor.mp4&quot;
+</code></pre>
+<p>若 FFmpeg 不在系统路径上，在命令后追加 <code>--ffmpeg</code> 和可执行文件路径。选择带有 <code>blackdetect</code>、<code>cropdetect</code>、<code>showinfo</code> 与 <code>ebur128</code> 真峰值测量支持的构建。只读取第一条非封面视频及第一条音轨。常用 MP4、MOV、MKV、WebM 均可作为输入。无音轨时跳过响度。</p>
+<p>黑场检查逐帧寻找至少 0.25 秒的近黑片段。暗边每秒取两帧，至少四个有效样本中有八成的四边读数相同，且至少一边达到 4 像素时才提示。阈值是初筛起点，短时黑条可能漏检，暗色布景可能误报。短输入和极低响度输入可能没有可用的综合响度。工具不会裁剪、调色、重混或自动判定影片合格。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>发现</th>
+<th>先回看哪里</th>
+<th>可以怎样修正</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>黑条或整帧偏黑</td>
+<td>门缝出现前后，四边是否稳定，黑色是否随遮挡移动</td>
+<td>保留刻意的黑场和深檐。固定边框先查源画幅，再决定是否重新构图</td>
+</tr>
+<tr>
+<td>跨镜忽冷忽暖</td>
+<td>在两镜中找同一块湿石，比较阴影和受光面</td>
+<td>分别校正曝光与白平衡，再做整体风格。按目标色彩空间转换及标记</td>
+</tr>
+<tr>
+<td>闸门显轻</td>
+<td>听卡响、索轮和海浪的先后，看固定爬梯有没有跟着门动</td>
+<td>保留传动延迟，固定梯子，让水滴在门停后继续落下</td>
+</tr>
+<tr>
+<td>手机外放听不见开门</td>
+<td>试听只剩中频时能否认出索轮与铜件</td>
+<td>保留摩擦起音，在卡响附近暂退浪声。根据目标平台复测响度与峰值</td>
+</tr>
+<tr>
+<td>首帧不适合作封面</td>
+<td>查看平台是否有独立封面位，逐帧检查片头、片尾和字幕</td>
+<td>优先单交封面。若必须写入图像，另出发布版，重新核对总帧数、音画同步和剪点</td>
+</tr>
+</tbody>
+</table></div>
+<p>交付时把计划表、各镜参考、母版、发布版和封面分开列明。只给真实存在的文件标记完成。记录已测结果、待复看片段和有意保留的暗场。参考方法的出处见 <a href="#sources">资料索引</a>。</p>
+</article>
+<article class="guide" id="examples" hidden><h1>可直接改写的委托示范</h1>
+<p>下列为原创示范，参数可换。用户只要某一项时只交那一项。提示词尽量写成模型能直接看见的画面，别把项目笔记、镜头外的背景故事和所有备选项一起塞进去。</p>
+<h2>沙海原型　风井开闸</h2>
+<p><strong>设计理由</strong>　风井把夜间冷空气导入地下库房。每天日出前只有几分钟可以换气。巨构是顺风偏转的石质导流罩，计时工具是一条沿刻槽移动的光。外景用 01 的亮调，借 04 的深褐交代石檐底面。人物、机械、铭记时间的刻线共享「斜切一角」的形状。</p>
+<h3>单张屏保 · 中文定稿</h3>
+<blockquote>
+<p>9∶19.5 竖构图。日出后不久，白垩色的尘天，顶部三成从浅灰过渡到暖象牙色，适合深色时钟。两层退向雾中的岩岛之间，巨大的楔形风井从画面右侧伸出，尾端完全越界。风井底面宽而暗，侧面只开三道间距逐渐变小的检修缝。左上方的太阳照亮风化石壳的斜切边，檐影向右下方延伸。下方偏左，一名原创巡井员沿脊线走向开口，身高约占画高 4%。罩头粗布被风向右拉平，靴印在身后变淡。干沙受风贴地向右流，逆光中只有零星矿物闪点。近处砂脊锋利，远岩对比很低。表面保留石粉、粗麻和暗铜三种不同的反射，暗部有层次，亮部柔和过渡。满幅无字，无界面、黑边、霓虹和额外飞行器。</p>
+</blockquote>
+<h3>同一画面的英文提示词</h3>
+<blockquote>
+<p>Vertical full-bleed lock screen, 9:19.5. A chalk-white morning sky diffused by airborne dust, with a quiet pale upper third for a dark clock. Two isolated outcrops fade into haze. A colossal wedge-shaped wind intake projects into frame from the right, its far end cropped beyond the edge. A broad dark underside, three progressively closer maintenance slots, one bevel catching sunlight from the upper left. The shadow falls down and right. Low on the left ridge, an original wind-station keeper, four percent of frame height, walks towards the opening. Coarse hood cloth and surface sand stream to the right. Footprints soften behind the keeper. Crisp foreground ridge, subdued distant contrast, powdered stone, rough linen, one rubbed bronze edge. Gentle highlight roll-off, readable shadow planes. No lettering, interface, borders, neon or additional aircraft.</p>
+</blockquote>
+<p>需要白字时换深色方案，将巨檐延展至画顶，亮天移到中部的两座岩岛之间。不要同时保留亮天顶部和白时钟。</p>
+<h3>从静帧扩成 8 秒动作</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>秒</th>
+<th>画面与运动</th>
+<th>声音</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–3</td>
+<td>固定在屏保远景。细沙向右，巡井员仅迈出最后一步，在影界站定</td>
+<td>远风里出现一声很近的砂粒敲击</td>
+</tr>
+<tr>
+<td>3–5</td>
+<td>切手部。袖口保持斜切，右手将三槽铜扣沿水平导轨推到止点</td>
+<td>风退远，铜扣摩擦，到底轻响</td>
+</tr>
+<tr>
+<td>5–8</td>
+<td>机位在檐下，固定看向开口。受力轴带起一片厚闸，一束晨光从地面延伸到第三条刻槽，落砂随后停止</td>
+<td>绞索低鸣，空气涌入，最后只剩一丝布响</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>同系列实物。</strong> 将三条检修缝移到纸盒侧脊，正面只保留斜切楔形，底纸裸露的细线代表晨光。选择无涂布砂色纸与深褐一墨，先打样观察最细缝会不会糊住。</p>
+<h2>A　一个主题，三种媒介 · 潮汐档案馆</h2>
+<p><strong>共用设定</strong>　退潮后才开放的海崖档案馆。选 11 卡拉丹的潮冷环境，以 04 厚檐的遮光逻辑保护纸张。识别特征是右侧有断口的偏心拱、三条旧潮线和被手摸亮的黄铜闩。湿黑玄武岩、旧麻布、青灰天光，暖色只给接触点。外风向画面右侧。</p>
+<h3>1　手机锁屏净图</h3>
+<blockquote>
+<p>竖版满幅 1440 × 3120。海雾中的潮汐档案馆，视点在潮湿栈桥上。画面最上方三成是一整片低对比的深青灰雾，适合叠白色时钟。左侧巨大的玄武岩拱肩从画幅中部伸入，拱的右边断开一掌宽，窄缝露出远海的一道雾白。下三分之一的弧墙上留三条不等高的陈旧潮线，栈桥尽头一辆小手推车只占画高的百分之三。海侧漫光照见湿石断边与推车轮迹，背风面接近炭黑但能分清两层。仅在门闩末端留一笔暗铜色。近处细水向右流，远处看不清浪花。干净底图，不绘时钟、图标、标题、边框或额外人物。</p>
+</blockquote>
+<p>配套主屏沿用湿石和深雾，收掉推车，把窄缝移到右缘，图标区仅余缓慢的明度变化。两张在真实界面下复查最亮点。</p>
+<h3>2　单墨包纸</h3>
+<blockquote>
+<p>展开为平面，原色灰纸留白，深蓝黑一墨。单元 60 × 60 mm，外轮廓是一座右侧缺口的拱。内侧仅保留三条错开终点的潮线。下缘水平切平，右侧断口与下一枚的外弧之间留足纸色。整单元直铺，四边留白均衡。只画封闭色面与等宽线，无投影、透视、字和纸张样机。交付可编辑单元与 3×3 预览。</p>
+</blockquote>
+<p>制作时从 <a data-file="1" href="#studio">岩拱集水</a> 提取三条弧槽，删除其余三条和中心实心形，改成墨线、移除底色并检查开口。做双行错位版时单元改为 60 × 120 mm，第二行右移 30 mm，把越界路径复制到左缘。两款分开输出。</p>
+<h3>3　15 秒竖屏短片</h3>
+<p>默认 9∶16、24 fps、360 帧。相机始终在海岸线同侧，海在画面右方，闩从左向右滑，门向上升。小推车停在暗侧。以下每行可单独用作镜头词，前置共用设定。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>秒</th>
+<th>画面、动作与机位</th>
+<th>声音与衔接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–4</td>
+<td>平视远景固定。巨拱压住栈桥，海水从最下方潮线退开，拱下仍黑</td>
+<td>远浪隔雾，近处滴水。最后一声滴答接近景</td>
+</tr>
+<tr>
+<td>4–7</td>
+<td>近景固定。右手压住闩柄，向右推到止点，掌根把水挤到亮边，闩上三条刻槽保持平行</td>
+<td>退掉海声，留下粗糙摩擦。锁止声先于门移动</td>
+</tr>
+<tr>
+<td>7–12</td>
+<td>贴地低机位，只见门底和石槛。重门垂直抬起，亮缝从无到有，水珠被带起再落下。门开启到一半停稳</td>
+<td>起初只有索具受力，随后腔体低鸣，停住时金属短弹</td>
+</tr>
+<tr>
+<td>12–15</td>
+<td>回首镜原位，三条潮线都可见，门底停在上一镜高度。光落进档案馆，一角麻布向右抬起</td>
+<td>海风第一次穿过洞口，尾音保留到画面结束</td>
+</tr>
+</tbody>
+</table></div>
+<p>道具参照词可写为「同一只横移铜闩，手掌长，矩形止块在右端，握柄有三道等距浅槽，磨亮区仅在下缘。中灰底，同尺度正面、右侧和四分之三视角，再给一对闭合和推到底的状态图。漫射棚光，无字」。按实际画面检查握柄朝向、槽数、闩开后的止点。</p>
+<h2>B　完全没有沙漠的产品图 · 黑瓷香器</h2>
+<blockquote>
+<p>方形电商封面。保留上传黑瓷香器的真实外沿、足圈、盖孔与品牌字样，器物约占画高一半，底部稳落在深灰石台。相机略高于盖口，后方两道大型模压曲壁向内收拢并越出画面。窄顶窗在右侧曲壁拉出一条冷白宽反光，黑瓷釉面只出现更窄、更清楚的一笔反射。器脚下有贴地暗影。一缕香烟从真实盖孔升起，穿过窗光即消失。左上角留纯净暗面供后排中文标题。无飞船、沙漠、人物、蓝色灯条或虚构标签。</p>
+</blockquote>
+<p><strong>失真时</strong>先复用产品原图，单独做环境和接触影。视觉重心仍被背景抢走时，压低墙面反光。不要用修改产品形状解决构图。</p>
+<h2>C　无人物动态壁纸 · 霜壳</h2>
+<blockquote>
+<p>6 秒无声竖屏循环。青黑石面上，三枚大小不同的薄壳在画面中下部相接，壳间露出一条偏心的蓝灰缝。顶部与底部维持安静的暗面。相机、焦距、壳体和亮缝边缘固定。薄膜在微弱气压下完成一次缓慢起伏，反光贴着薄膜移动，最大位移在中段，最后回到同一位置和速度。没有切镜、变焦、呼吸式曝光、飘字或无来由的发光粒子。</p>
+</blockquote>
+<p>若实际视频工具不能维持闭环，锁住结构层，单独制作周期性薄膜位移与附着高光。循环播放三遍，比较跨接帧的速度与亮度。</p>
+<h2>D　异地人物海报 · 雪线测绘员</h2>
+<blockquote>
+<p>4∶5 竖幅，原创成年测绘员在风雪里侧身看向画外，脸占画面右侧，左上保留平整雾白给深色片名。远景雪堤斜面与肩部层叠防风布平行，颈部只留一枚压暗的氧化铜扣。额角有湿发，帽檐挡住部分侧光，眼睛由雪地反射托亮。风从左向右，近处的冰晶粘在布面缝线，远处的高压闸仅见一截底缘。深灰、雪白、冷蓝三层里，铜扣只亮一点。保留肤色细节和布纤维，净底无字。</p>
+</blockquote>
+<p>后排标题「雪线以北」，四字保留完整骨架，以雪堤的坡度处理一个收笔。先看手机缩略图，再决定是否加副标题。</p></article>
+<article class="guide" id="sources" hidden><h1>依据与边界 · 资料可按问题追溯</h1>
+<h2>取样与参考资料</h2>
+<p>色样来自项目研究时留存的图文资料。表中的 DOCX 媒体名和取样框仅用于追溯，使用本技能无需原文档。创作时按目标材质和显示条件调整，不能将其当作官方电影调色数据。</p>
+<p><strong>《电影〈沙丘〉的太空史诗美学》</strong> 提供三部曲场景和工业设计线索。按文内顺序，第一节自然环境用于场景 01–03，第二节旧阿拉肯用于 04、07、08，第三节聚居地用于 05、06、14，第四节新阿拉肯用于 13，第五节其他星球用于 09–12、15，第六节工业设计用于 16 与器物设计。嵌图包括概念图、美术提报拼页、访谈画面和剧照。取样区、方法和用途见 <a href="#atlas">场景索引</a> 与 <a href="#studio" data-file="csv">原始色样记录</a>。包内保留数值、图注定位和原创几何样板，未附影片画面。</p>
+<p><strong>Miller 的《沙海纪元》短片制作复盘</strong> 是个人项目经验。提炼出先筛静帧、独立道具参照、主动作分解、黑边与色温检查、声音留白、发布封面。示例中的 12% 人物高度、1.65 秒静音、特定均衡器参数、生成次数、节约比例和平台表现均不作为电影事实或通用门槛。5 秒、24 fps 的常规成片区间为 120 帧，制作时含首尾两个采样点的计数需单列。</p>
+<h2>分镜与制片参考</h2>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://miliagent.com/library/">Miller · N°16《沙海纪元》制片与终剪</a> 介绍了独立准备道具视图、将复杂动作分镜试拍，以及检查画幅、混音与封面的思路。本项目用 H7 铜闩的左右止点记录连续性，用只读检查提示复核位置。</li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://skilldb.dev/skills/storyboard-styles/storyboard-villeneuve-scale">SkillDB · Villeneuve Vast-Scale Storyboarding</a> 讨论了留白、接近巨构时的比例线索、气氛遮挡与声音标注。本项目以雾港的车、梯、闸门组成尺度参照，按观众辨认所需的时间分配镜长。</li>
+</ul>
+<p>《雾港放行》、分镜表、检查脚本与手册中的镜长编辑器由本项目独立编写。以上资料仅供追溯，发行包不收录外部技能的原文、脚本或素材。MIT 许可适用于本项目有权许可的内容，不涵盖电影、商标、外部文章或其他项目。此项目为非官方创作工具，与原作和影片权利方无隶属关系。</p>
+<p>下列资料用于核对主创做法与项目事实。场景编号、构图坐标、色样组合、三种矢量图案、原创情节、时码和故障处理均属设计转译。只在需要解释出处时引用相应条目。</p>
+<h2>01　空间与文化</h2>
+<ul>
+<li>美术指导 Patrice Vermette 解释卡拉丹的海岸记忆、岩地如何构成沙中的安全点，以及城市与防御建筑的关系。<a target="_blank" rel="noopener noreferrer" href="https://www.moviemaker.com/dune-production-designer-patrice-vermette-denis-villeneuve/">MovieMaker · 美术指导自述</a></li>
+<li>厚斜墙、采光井及卡拉丹的室内质感可从建筑如何回应气候理解。<a target="_blank" rel="noopener noreferrer" href="https://www.elledecor.com/life-culture/a38066050/dune-set-design/">ELLE Decor · 场景设计访谈</a></li>
+<li>第二部的美术提报可直接对照 Sietch Tabr、Maker’s Temple 等场景，注意辨别概念设定和完成画面。<a target="_blank" rel="noopener noreferrer" href="https://assets.adg.org/media/submissions/2024-10-31_12-51-52/1-PV_dune_book_AW2025_FINAL_VERSION_1.pdf">Art Directors Guild · Patrice Vermette 美术提报 PDF</a></li>
+<li>Vermette 与置景师 Shane Vieau 谈岩壁记忆、指纹、捕水、黑色工业曲面与皇室工艺。<a target="_blank" rel="noopener noreferrer" href="https://filmandfurniture.com/2024/12/design-secrets-of-dune-part-two/">Film and Furniture · How Spaces Shape Cultures</a></li>
+<li>第三部的卵群形态、细胞刻痕和住宅中陶瓷压印取代岩壁手刻，体现了同一母题被不同社会结构采用的效果。<a target="_blank" rel="noopener noreferrer" href="https://www.architecturaldigest.com/story/an-exclusive-first-look-at-the-sets-of-dune-part-three">Architectural Digest · Vermette 访谈</a></li>
+<li>导演亲述新城、倒金字塔、绿色特权与岩居，适合核对宏大空间和亲密空间的对照。<a target="_blank" rel="noopener noreferrer" href="https://www.architecturaldigest.com/video/watch/behind-the-frame-denis-villeneuve-breaks-down-the-sets-of-dune-part-three">Architectural Digest · Behind the Frame 含文字稿</a></li>
+</ul>
+<h2>02　摄影与视觉效果</h2>
+<ul>
+<li>第一部追求高温、带雾、少蓝的天空，用实景与大型布景建立可信的光。<a target="_blank" rel="noopener noreferrer" href="https://theasc.com/article/dune-fear-is-the-mind-killer/">American Cinematographer · Fear Is the Mind Killer</a></li>
+<li>第一部经历数字摄影、转录胶片和回扫的混合处理。细颗粒仅是创作模拟手段之一。<a target="_blank" rel="noopener noreferrer" href="https://theasc.com/article/dune-hybrid-finishing-digital-to-film-and-back/">American Cinematographer · Hybrid Finishing</a></li>
+<li>第二部按质地和人物距离选择镜头，日食时改变蓝绿进入量，吉迪外景另用红外处理。两个特殊场域的逻辑各异。<a target="_blank" rel="noopener noreferrer" href="https://theasc.com/article/expanding-view-dune-part-two/">American Cinematographer · Expanding the View</a></li>
+<li>视效总监 Paul Lambert 解释红外场景测试与动作用实景匹配时段、日照和地形的要求。<a target="_blank" rel="noopener noreferrer" href="https://www.motionpictures.org/2025/02/oscar-nominated-vfx-supervisor-paul-lambert-on-infrared-insanity-in-dune-part-two/">The Credits · Paul Lambert 访谈</a></li>
+<li>第三部由 Linus Sandgren 摄影，创作基础转向 65 mm 胶片，主构图以 2.20∶1 为出发点，强调与人物的亲近感。手机竖幅应重新取景。<a target="_blank" rel="noopener noreferrer" href="https://www.panavision.com/highlights/highlights-detail/denis-villeneuve-linus-sandgren-asc-fsf-on-making-dune-part-three">Panavision · 导演与摄影指导对谈</a></li>
+<li>维伦纽瓦在中文媒体报道的对谈中强调实景、放缓节奏与人物视角的联系。<a target="_blank" rel="noopener noreferrer" href="https://ep.ycwb.com/epaper/ycwb/html/2024-03/18/content_7_635431.htm">《羊城晚报》· 导演维伦纽瓦畅谈科幻与写实</a></li>
+</ul>
+<h2>03　服装、道具与视觉识别</h2>
+<ul>
+<li>贴体服装以运动、排汗、层次与个人饰物建立可信度。<a target="_blank" rel="noopener noreferrer" href="https://costumedesignersguild.com/dune-past-present-future/">Costume Designers Guild · Jacqueline West 与 Bob Morgan</a></li>
+<li>身份与地域变化通过罩纱、粗麻、丝绒和拼织层次体现。<a target="_blank" rel="noopener noreferrer" href="https://www.motionpictures.org/2024/03/unveiling-the-bene-gesserits-secrets-with-dune-part-two-2-costume-designer-jacqueline-west/">The Credits · Jacqueline West</a></li>
+<li>第一部的关键场景、沙虫概念与服饰开发，第二部的幼体概念和实体道具，分别见制作团队项目页。<a target="_blank" rel="noopener noreferrer" href="https://www.wetaworkshop.com/projects/dune-part-one">Wētā Workshop · 第一部</a>　<a target="_blank" rel="noopener noreferrer" href="https://www.wetaworkshop.com/projects/dune-part-two">Wētā Workshop · 第二部</a></li>
+<li>第一部有姿态相关的陀螺仪控件和声波探测器。第二部有全息战术桌、瞄准图形及受油滴、虫形和节奏启发的图形。界面可少而具体，也可在叙事需要处复杂。<a target="_blank" rel="noopener noreferrer" href="https://territorystudio.com/project/dune/">Territory Studio · 第一部</a>　<a target="_blank" rel="noopener noreferrer" href="https://territorystudio.com/project/dune-part-two/">Territory Studio · 第二部</a></li>
+<li>宣传主视觉可以突出人物高潮瞬间。海报与环境远景采用不同占比。<a target="_blank" rel="noopener noreferrer" href="https://www.wearebond.com/case-studies/duneparttwo">BOND · Dune Part Two 宣传案例</a></li>
+</ul>
+<h2>04　动作、剪辑和声音</h2>
+<ul>
+<li>从光向匹配到平台角度、速度与身体失衡，动作的重量来自物理反应。<a target="_blank" rel="noopener noreferrer" href="https://www.vanityfair.com/video/watch/notes-on-a-scene-dune-part-two-director-denis-villenueve-breaks-down-a-scene">Vanity Fair · 导演分解动作场面</a></li>
+<li>Joe Walker 谈长镜内的节拍、眼神与静音看片，以及第二部的主观插入和节拍硬切。<a target="_blank" rel="noopener noreferrer" href="https://blog.frame.io/2021/10/27/art-of-the-cut-dune-joe-walker/">Frame.io · 第一部剪辑访谈</a>　<a target="_blank" rel="noopener noreferrer" href="https://borisfx.com/blog/AOTC/art-of-the-cut-dune/">Boris FX · 第二部剪辑访谈</a></li>
+<li>第一部以微小砂粒、环境底声与心理空间建立主观听觉。第二部以砂介质受力与不同强度的风表现尺度。<a target="_blank" rel="noopener noreferrer" href="https://mande.net/btl/crafts/sound/dune-mangini-green/">Mark Mangini 与 Theo Green 访谈</a>　<a target="_blank" rel="noopener noreferrer" href="https://www.asoundeffect.com/dune-part-two-sound/">Richard King 访谈</a></li>
+<li>Hans Zimmer 用速度、音色与独奏空间改变主题的情绪。技能只迁移配器思路，示例使用原创动机。<a target="_blank" rel="noopener noreferrer" href="https://www.vanityfair.com/video/watch/how-hans-zimmer-created-the-score-for-dune-part-two">Vanity Fair · 第二部配乐讲解</a></li>
+</ul>
+<h2>05　技术核对</h2>
+<ul>
+<li>EBU R 128 推荐的平均节目响度为 −23 LUFS。文章所用 −14 LUFS 和 −1.5 dBTP 是其项目目标，网络和广播版本应各按交付规范确定。<a target="_blank" rel="noopener noreferrer" href="https://tech.ebu.ch/publications/r128">EBU R 128</a></li>
+<li>concat 解复用器要求相同的流结构，包括编码与时间基等。仅凭两个 avcC 数据长度都是 51 字节无法认定内容一致或保证无损拼接成功。<a target="_blank" rel="noopener noreferrer" href="https://ffmpeg.org/ffmpeg-formats.html#concat">FFmpeg Formats · concat</a></li>
+<li>视频脚本使用 FFmpeg 内置滤镜进行检测与测量，相关参数见 <a target="_blank" rel="noopener noreferrer" href="https://ffmpeg.org/ffmpeg-filters.html">FFmpeg Filters · blackdetect、cropdetect、ebur128</a>。</li>
+</ul>
+</article>
+<div class="foot"><span>在 Codex 中输入　$dune-film-style ＋ 主题 ＋ 用途 ＋ 尺寸或时长</span><span>非官方项目 · 参考色样用于创作，构图与纹样为原创示意。</span></div><div hidden id="toast" role="status"></div>
+<script>
+const looks=[{"id":"01","name":"沙海白昼","source":"《邓肯抵达》概念图","media":"image2.jpeg","rect":[0.01,0.025,0.99,0.88],"hex":["#C09674","#D1AE8C","#D5CAB9","#DAD6CA","#DFDBCF"],"mood":"辽阔、无处藏身","shape":"白垩色天幕压低天际，远岩如岛，近处一条弯脊逆着行进方向切入","light":"右上强日光被扬尘散开，背坡蓄暖，近岩的断口最清楚","mat":"沙粉磨平迎风面，背坡存细纹","move":"风撕走脊线上一层薄沙，远处路标变淡","sound":"细砂擦过空管，远风持续","fix":"天空泛蓝或沙层都一样清楚时，让远岩靠近天色，重画背坡","tile":0},{"id":"02","name":"风暴前沿","source":"沙暴","media":"image3.jpeg","rect":[0.02,0.2,0.98,0.8],"hex":["#3F291F","#674530","#80593B","#B89B80","#E9DCD1"],"mood":"危险将至","shape":"暗墙吃掉半边天，小型参照物靠近下沿，另一侧只留窄亮出口","light":"透射的亮边先断在云腹，地面比天幕晚一步变暗","mat":"细尘悬高，粗颗粒贴地滚动","move":"暗墙沿地形推近，最远一层先消失","sound":"远处低滚渐近，末尾吞没高频","fix":"烟像爆炸球时，铺平底边，把旋涡限制在前沿","tile":0},{"id":"03","name":"日食伏击","source":"日食期间的伏击","media":"image4.jpeg","rect":[0.09,0.25,0.91,0.73],"hex":["#3A1409","#501E0F","#723016","#913916","#B74A15"],"mood":"异常天象、戒备","shape":"两道不相交的坡面托住一个孤立剪影，阻断正常地平线","light":"日光失去大部分蓝绿，铜红中保留棕黑晶粒，最亮处只到灼橘","mat":"氧化砂、深褐硬壳、薄面纱","move":"斜切的影界缓慢掠过目标","sound":"风被压低，只剩布料拍打","fix":"像浪漫落日时，删掉金边和蓝紫晚霞，收窄亮部","tile":0},{"id":"04","name":"旧城深檐","source":"官邸庭院概念图","media":"image13.jpeg","rect":[0.02,0.1,0.98,0.85],"hex":["#140D04","#1B160A","#322B1E","#AB987A","#E5D9CB"],"mood":"封闭、防御","shape":"厚挑檐横压视野，第二重门洞错位，只从门的侧壁读出厚度","light":"高处开缝，热白外光落在浅石上再反弹入暗面","mat":"切岩大板、毛孔、门槛磨亮的窄带","move":"暗门缓开，亮带沿门侧的厚度延伸","sound":"石面低摩擦接短回声","fix":"像薄纸布景时，露出门洞侧面与地面投影的转折","tile":2},{"id":"05","name":"穴地聚落","source":"公共穹顶厅","media":"image26.jpeg","rect":[0.05,0.09,0.85,0.585],"hex":["#1B1815","#312B25","#634632","#A37B5A","#DABCA1"],"mood":"共同生活、记忆","shape":"狭入口转入穹顶，外围小龛大小不一，活动围绕一处空心","light":"穿孔高窗破成疏密不等的亮斑，落在粗布和凿岩上","mat":"赤褐手凿岩、烟熏边、修补麻布","move":"一道帘边被穿堂风掀开又落回","sound":"近处织物摩擦，远处低声交谈","fix":"洞穴像酒店时，降低边缘整齐度，补一处反复修补的痕迹","tile":1},{"id":"06","name":"双池水殿","source":"水池边的柱廊概念图","media":"image38.jpeg","rect":[0.02,0.03,0.98,0.98],"hex":["#17120F","#2A1D14","#4E3520","#9C8B70","#EBE1CE"],"mood":"珍贵、守护","shape":"截取偏心池沿和一组扇形石阶，用水面负形隔开两列柱脚","light":"顶孔筛出骨白天光，低处深水只把碎光反到一根柱上","mat":"石灰沉积、水线以下的暗石、磨平的台沿","move":"一滴水把明亮倒影推成断弧","sound":"单滴落水后回声越过池面","fix":"蓝绿过艳时，压暗水底，把最亮的色交给反光","tile":1},{"id":"07","name":"帝国行宫","source":"行宫内部","media":"image23.jpeg","rect":[0.35,0.08,0.97,0.46],"hex":["#161410","#27231D","#383229","#554E42","#BEB4A8"],"mood":"等级与仪式","shape":"层台逐级内收，中央高位留小块空白，规则支架暗示可折叠结构","light":"屋顶板缝在地面形成相交的窄光带，阶面侧光逐层减弱","mat":"深色消光合金、铰接缝、少量拉丝亮边","move":"一排折板依次绷直，光带在止点合拢","sound":"索具张紧后一次沉闷锁止","fix":"像庆典舞台时，拿掉追光灯，借层高和长距离拉开地位","tile":2},{"id":"08","name":"夜袭余火","source":"阿拉肯夜袭","media":"image18.jpeg","rect":[0.02,0.19,0.98,0.7],"hex":["#16120D","#1F160F","#302116","#5D4127","#EDA55C"],"mood":"秩序破裂","shape":"巨大暗体被烟层截断，地面散开三处不同亮度的余火","light":"火源只照亮近侧烟底，背风区域仍保留暗阶","mat":"焦砂、熏黑重甲、失光金属","move":"一股黑烟遮过远处最后一处亮口","sound":"远处闷响迟到，近处颗粒落下","fix":"像焰火秀时，去掉多余火点，用遮挡与声画时差表现距离","tile":0},{"id":"09","name":"吉迪内室","source":"哈克南家族的私人房间","media":"image62.jpeg","rect":[0.02,0.01,0.98,0.38],"hex":["#070F18","#111F2D","#273849","#52667C","#BFD5EA"],"mood":"密闭、工业压迫","shape":"两侧连成一体的黑色肋壁向内翻卷，极亮出口偏离中心","light":"冷白条形反光沿曲率滑行，背向光的黑面仍分三层","mat":"覆尘黑色模压壳、圆角连续接缝、局部油膜","move":"一圈活门沿肋骨收拢，反光随曲面缩短","sound":"空腔低鸣，阀门回弹","fix":"像铬制跑车时，加宽并压暗高光，打断一段积尘反射","tile":1},{"id":"10","name":"吉迪外场","source":"吉迪主星竞技场","media":"image63.jpeg","rect":[0.32,0.56,0.97,0.98],"hex":["#0D0D0C","#1D1D1D","#313130","#5D5D5B","#CFCFD1"],"mood":"公开审视、陌生感","shape":"重复黑色看台压成水平密带，空场中只留一道有机弧线","light":"室外呈红外摄影般的异质黑白，浅色表面苍白，深色织物和硬壳各自分层","mat":"粉白细孔、黑壳、粗织带","move":"高架遮棚的硬影扫过浅色场地","sound":"整齐脉冲突然让位给一声干摩擦","fix":"普通灰片感过重时，按材质重新分配明度，保留硬接触影","tile":1},{"id":"11","name":"卡拉丹雨岸","source":"冥想室","media":"image70.jpeg","rect":[0.02,0.012,0.97,0.695],"hex":["#0D0D0D","#131416","#1A1F22","#2F383B","#55646B"],"mood":"离乡、潮湿记忆","shape":"暗色圆口切出狭长雨岸，前景旧木压住低处，海面只占一线","light":"阴天漫射光从海侧进，湿石返出青灰细亮边","mat":"深木、潮石、冷雾、旧织毯","move":"雨痕顺弧窗下缘汇成一股","sound":"闷雨隔窗，木框轻响","fix":"像冷蓝滤镜时，木材恢复微暖，让潮湿只出现在受雨面","tile":1},{"id":"12","name":"凯坦庭院","source":"伊勒琅公主的办公室","media":"image72.jpeg","rect":[0.1,0.22,0.88,0.77],"hex":["#242016","#4F4A3E","#746B57","#BEB5A1","#FBF5EA"],"mood":"礼制、精密与距离","shape":"以一大一小的圆缺和错层墙框出斜向庭院，给轴线留一次偏转","light":"中性日光经浅石与静水二次反射，细铜缝短暂发亮","mat":"细骨料混凝土、旧铜条、皮革与少量绿植","move":"水面反光掠过金属嵌缝","sound":"衣料短擦，水声藏在远处","fix":"像金色豪宅时，撤掉大片金色面，只在交接处保留铜线","tile":2},{"id":"13","name":"新城宫轴","source":"迷宫入口","media":"image59.jpeg","rect":[0.005,0.005,0.995,0.995],"hex":["#0C0B0B","#302414","#453729","#7B6957","#D8D1CD"],"mood":"权力、被注视","shape":"外倾高墙夹出渐窄通道，悬空的下缘指向远端小开口","light":"一线顶部日光与地面亮缝前后对齐，墙面明度向深处递减","mat":"整片砌石、压印陶板、克制的金属格栅","move":"侧墙的阴影沿通道收窄，出口仍在原处","sound":"脚步的回声越走越短","fix":"只有宏大而无压力时，拉长通路，把可进入区域缩到末端","tile":2},{"id":"14","name":"岩居家室","source":"契妮家族的猎屋访谈选帧","media":"image35.jpeg","rect":[0.02,0.025,0.98,0.97],"hex":["#0F0F11","#1E1412","#3A1F15","#7F6745","#E2DED5"],"mood":"亲密、庇护","shape":"岩层圆转包住低矮座台，洞外只有一小片过亮的天空","light":"温暖顶光沿弯角二次回填，窗下亮，床边暗","mat":"同岩凿出的家具、掌痕、褪色赭布","move":"吊起的织物轻拂石沿，露出一段旧刻痕","sound":"近处一口气，陶器轻碰","fix":"像空展厅时，把边角磨圆，在手能够到的地方留岁月痕迹","tile":1},{"id":"15","name":"瓦拉赫冰蓝","source":"圣母莫希阿姆的办公室","media":"image74.jpeg","rect":[0.05,0.55,0.51,0.88],"hex":["#050D15","#073555","#155472","#8C9BA8","#CAD6E3"],"mood":"秘密、繁衍","shape":"高低不一的卵壳群围绕偏心腔室，局部刻痕由细胞分裂的间隙生长","light":"冰蓝散射光包住外轮廓，缝内不透光，浅色集中在薄壁边","mat":"深蓝石、霜化半透膜、凹刻细脉","move":"冷雾绕过一枚壳体，慢慢显出下一枚","sound":"密室气鸣，近处一次气阀轻颤","fix":"像深海霓虹时，去掉发光描边，让蓝色来自介质的透射","tile":1},{"id":"16","name":"浮力工场","source":"气囊式采集设备","media":"image90.jpeg","rect":[0.04,0.12,0.94,0.97],"hex":["#524538","#756858","#D9CABB","#ECDACE","#F4E3D6"],"mood":"漂浮中的重量","shape":"气囊大弧超出画顶，数根系索汇到低垂的小载荷，重心明确","light":"逆光穿过旧织膜，支架与吊舱近乎实黑","mat":"褪色织膜、分节承力环、被磨白的绳结","move":"横风推偏囊体，绷紧的绳索稍后带动载荷","sound":"布膜绷响，扣件随后一声轻碰","fix":"设备像气球玩具时，补载荷和线绳受力，再加一层远处尘幕","tile":0}], tiles=["<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"60mm\" height=\"60mm\" viewBox=\"0 0 600 600\">\n  <rect id=\"ground\" width=\"600\" height=\"600\" fill=\"#DCC7A2\"/>\n  <g id=\"ink\" fill=\"#28241F\">\n    <path d=\"M0 194 C92 194 138 119 244 52 C259 81 269 116 300 143 C333 172 404 194 600 194 V204 C450 204 357 201 300 180 C249 161 233 127 230 83 C139 139 96 204 0 204 Z\"/>\n      <g fill=\"none\" stroke=\"#28241F\" stroke-width=\"7\">\n        <path d=\"M29 166 C79 161 116 106 195 64 M223 47 L263 25\"/>\n        <path d=\"M0 228 C84 228 134 182 192 146 M217 130 C227 174 250 190 290 204\"/>\n      <\/g>\n      <g fill=\"none\" stroke=\"#28241F\" stroke-width=\"7\">\n        <path d=\"M398 224 Q491 228 600 228\"/>\n        <path d=\"M310 95 C333 125 375 153 464 162 M492 165 L553 168\"/>\n      <\/g>\n    <g transform=\"translate(-300 300)\">\n      <path d=\"M300 143 C333 172 404 194 600 194 V204 C450 204 357 201 300 180 Z\"/>\n      <g fill=\"none\" stroke=\"#28241F\" stroke-width=\"7\">\n        <path d=\"M398 224 Q491 228 600 228\"/>\n        <path d=\"M310 95 C333 125 375 153 464 162 M492 165 L553 168\"/>\n      <\/g>\n    <\/g>\n    <g transform=\"translate(300 300)\">\n      <path d=\"M0 194 C92 194 138 119 244 52 C259 81 269 116 300 143 V180 C249 161 233 127 230 83 C139 139 96 204 0 204 Z\"/>\n      <g fill=\"none\" stroke=\"#28241F\" stroke-width=\"7\">\n        <path d=\"M29 166 C79 161 116 106 195 64 M223 47 L263 25\"/>\n        <path d=\"M0 228 C84 228 134 182 192 146 M217 130 C227 174 250 190 290 204\"/>\n      <\/g>\n    <\/g>\n  <\/g>\n<\/svg>\n","<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"60mm\" height=\"60mm\" viewBox=\"0 0 600 600\">\n  <rect id=\"ground\" width=\"600\" height=\"600\" fill=\"#28241F\"/>\n  <g id=\"ink\" fill=\"#DCC7A2\">\n    <g fill=\"none\" stroke=\"#DCC7A2\" stroke-width=\"11\" stroke-linecap=\"round\">\n      <path d=\"M499 321 V505 Q300 568 101 505 V268 A199 199 0 0 1 499 268 V285\"/>\n      <path d=\"M471 337 V483 Q300 540 129 483 V268 A171 171 0 0 1 471 268 V301\"/>\n      <path d=\"M443 353 V461 Q300 512 157 461 V268 A143 143 0 0 1 443 268 V317\"/>\n      <path d=\"M415 369 V439 Q300 484 185 439 V268 A115 115 0 0 1 415 268 V333\"/>\n      <path d=\"M387 385 V417 Q300 456 213 417 V268 A87 87 0 0 1 387 268 V349\"/>\n      <path d=\"M359 395 Q300 428 241 395 V268 A59 59 0 0 1 359 268 V365\"/>\n    <\/g>\n    <path d=\"M270 384 V268 C270 228 320 228 320 268 L294 384 Z\"/>\n  <\/g>\n<\/svg>\n","<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"60mm\" height=\"60mm\" viewBox=\"0 0 600 600\">\n  <rect id=\"ground\" width=\"600\" height=\"600\" fill=\"#DCC7A2\"/>\n  <g id=\"ink\" fill=\"#28241F\">\n    <g transform=\"translate(0 0) rotate(0)\">\n      <path d=\"M290 48 H250 V89 H210 V130 H170 V171 H130 V212 H90 V253 H50 V292 H101 L290 96 Z\"/>\n      <path d=\"M310 48 H350 V89 H390 V130 H430 V171 H470 V212 H510 V253 H550 V292 H535 V268 H495 V227 H455 V186 H415 V145 H375 V104 H335 V63 H310 Z\"/>\n      <path d=\"M290 120 L125 292 H144 L290 141 Z M290 167 L170 292 H190 L290 188 Z M290 215 L215 292 H290 Z\"/>\n      <path d=\"M310 88 L507 292 H485 L310 110 Z M310 134 L462 292 H440 L310 157 Z M310 181 L417 292 H310 Z\"/>\n    <\/g>\n    <g transform=\"translate(600 600) rotate(180)\">\n      <path d=\"M290 48 H250 V89 H210 V130 H170 V171 H130 V212 H90 V253 H50 V292 H101 L290 96 Z\"/>\n      <path d=\"M310 48 H350 V89 H390 V130 H430 V171 H470 V212 H510 V253 H550 V292 H535 V268 H495 V227 H455 V186 H415 V145 H375 V104 H335 V63 H310 Z\"/>\n      <path d=\"M290 120 L125 292 H144 L290 141 Z M290 167 L170 292 H190 L290 188 Z M290 215 L215 292 H290 Z\"/>\n      <path d=\"M310 88 L507 292 H485 L310 110 Z M310 134 L462 292 H440 L310 157 Z M310 181 L417 292 H310 Z\"/>\n    <\/g>\n  <\/g>\n<\/svg>\n"], csv="编号,场景,图注简称,DOCX媒体文件,左,上,右,下,P05,P25,P50,P80,P97\n01,沙海白昼,《邓肯抵达》概念图,image2.jpeg,0.01,0.025,0.99,0.88,#C09674,#D1AE8C,#D5CAB9,#DAD6CA,#DFDBCF\n02,风暴前沿,沙暴,image3.jpeg,0.02,0.2,0.98,0.8,#3F291F,#674530,#80593B,#B89B80,#E9DCD1\n03,日食伏击,日食期间的伏击,image4.jpeg,0.09,0.25,0.91,0.73,#3A1409,#501E0F,#723016,#913916,#B74A15\n04,旧城深檐,官邸庭院概念图,image13.jpeg,0.02,0.1,0.98,0.85,#140D04,#1B160A,#322B1E,#AB987A,#E5D9CB\n05,穴地聚落,公共穹顶厅,image26.jpeg,0.05,0.09,0.85,0.585,#1B1815,#312B25,#634632,#A37B5A,#DABCA1\n06,双池水殿,水池边的柱廊概念图,image38.jpeg,0.02,0.03,0.98,0.98,#17120F,#2A1D14,#4E3520,#9C8B70,#EBE1CE\n07,帝国行宫,行宫内部,image23.jpeg,0.35,0.08,0.97,0.46,#161410,#27231D,#383229,#554E42,#BEB4A8\n08,夜袭余火,阿拉肯夜袭,image18.jpeg,0.02,0.19,0.98,0.7,#16120D,#1F160F,#302116,#5D4127,#EDA55C\n09,吉迪内室,哈克南家族的私人房间,image62.jpeg,0.02,0.01,0.98,0.38,#070F18,#111F2D,#273849,#52667C,#BFD5EA\n10,吉迪外场,吉迪主星竞技场,image63.jpeg,0.32,0.56,0.97,0.98,#0D0D0C,#1D1D1D,#313130,#5D5D5B,#CFCFD1\n11,卡拉丹雨岸,冥想室,image70.jpeg,0.02,0.012,0.97,0.695,#0D0D0D,#131416,#1A1F22,#2F383B,#55646B\n12,凯坦庭院,伊勒琅公主的办公室,image72.jpeg,0.1,0.22,0.88,0.77,#242016,#4F4A3E,#746B57,#BEB5A1,#FBF5EA\n13,新城宫轴,迷宫入口,image59.jpeg,0.005,0.005,0.995,0.995,#0C0B0B,#302414,#453729,#7B6957,#D8D1CD\n14,岩居家室,契妮家族的猎屋访谈选帧,image35.jpeg,0.02,0.025,0.98,0.97,#0F0F11,#1E1412,#3A1F15,#7F6745,#E2DED5\n15,瓦拉赫冰蓝,圣母莫希阿姆的办公室,image74.jpeg,0.05,0.55,0.51,0.88,#050D15,#073555,#155472,#8C9BA8,#CAD6E3\n16,浮力工场,气囊式采集设备,image90.jpeg,0.04,0.12,0.94,0.97,#524538,#756858,#D9CABB,#ECDACE,#F4E3D6\n";
+function diagram(j,c){
+let a='', grad='<defs><linearGradient id="air" x2="0" y2="1"><stop stop-color="'+c[3]+'"/><stop offset="0.67" stop-color="'+c[4]+'"/><stop offset="1" stop-color="'+c[2]+'"/></linearGradient><filter id="paper"><feTurbulence type="fractalNoise" baseFrequency="0.68" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs>';
+let col=i=>typeof i=='number'?c[i]:i;
+let r=(i,x,y,w,h,op=1)=>a+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+col(i)+'" opacity="'+op+'"/>';
+let e=(i,x,y,rx,ry,op=1)=>a+='<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+col(i)+'" opacity="'+op+'"/>';
+let p=(i,d,op=1)=>a+='<path fill="'+col(i)+'" opacity="'+op+'" d="M'+d+'Z"/>';
+let line=(i,x,y,u,v,w=1)=>a+='<path stroke="'+col(i)+'" stroke-width="'+w+'" d="M'+x+' '+y+'L'+u+' '+v+'"/>';
+let staff=(x,y,h=25,i=0)=>{r(i,x,y-h,2.3,h);p(i,x+' '+(y-h)+'l11 2 -11 3');line(i,x,y,x-18,y+2,1.3)};
+let ridge=(i,y)=>p(i,'0 '+y+' q120 -63 218 -59 t226 -16 Q610 '+(y-135)+' 820 '+(y-101)+'V460H0');
+r('url(#air)',0,0,800,450)
+switch(j){
+case 0:
+p(3,'0 231L62 208 114 211 152 166 198 165 223 185 246 178 269 196 285 193 316 222 450 240H0');p(2,'0 245Q370 248 615 186L810 214V460H0');ridge(1,364);p(0,'0 308Q125 295 340 268C265 318 351 326 628 378L810 425V460H0');staff(537,222,25,'#50331e');break;
+case 1:
+for(let k=0;k<6;k++)e(k%2?2:3,840-113*k,310-26*k,215-k*18,290-32*k,.81)
+p(1,'800 0H533C403 0 409 72 357 80C290 88 285 171 225 173C149 174 210 260 105 291C180 302 423 372 800 355');p(0,'800 0H693C527 11 520 82 489 90Q327 115 339 225Q270 249 279 290L800 390');ridge(2,429);p(0,'0 348Q178 360 800 455H0');staff(131,357);break;
+case 2:
+e(4,490,145,93,93);e(2,478,136,89,89);p(1,'0 210Q232 200 635 374H0');p(2,'0 369Q209 309 360 306T800 148V460H0');p(0,'0 333Q238 318 421 381T800 323V450H0');staff(590,274,34);break;
+case 3:
+p(3,'0 195L255 258 416 258 464 229 697 221 800 178V415H0');p(2,'0 196L253 261H610L800 192V460H0');p(4,'285 268L599 260 800 306 800 344');p(1,'0 0H800V34L268 212 0 228');p(0,'0 0H800V9L178 165 0 181');p(0,'0 157L173 149V315L0 374');p(2,'173 182L258 219V287L173 313');p(0,'800 118L655 167V272L800 303');p(1,'655 167L612 187V259L655 272');p(1,'0 371L173 311 800 405V460H0');p(0,'0 335L800 427V460H0');staff(428,278,28);staff(440,277,18);break;
+case 4:
+r(0,0,0,800,450);for(let u=0;u<6;u++){let x=400-u*12; e(1+u%2,x,192+u*22,420-34*u,222-17*u)}e(0,340,306,225,120);for(let k=0;k<14;k++){let x=186+k*24,y=135+Math.pow(k-6,2)*.8;r(4,x,y,10,25);p(3,x+' '+(y+18)+'l10 0 104 202 -23 0',.22)}e(1,380,396,470,55);e(3,455,363,185,16);staff(492,361,25);break;
+case 5:
+r(1,0,0,800,450);for(let u=0;u<9;u++)e(u%2?2:3,392,322,553-u*23,138-u*10);
+e(0,392,322,328,48);e(3,670,326,64,3);for(let k=0;k<7;k++){let x=k*130-12; r(0,x,0,36,254);r(2,x+36,0,12,254);r(4,x+48,0,3,254)}p(4,'245 0H349L614 320H444',.18);e(4,289,0,103,24);break;
+case 6:
+r(1,0,0,800,450);p(2,'0 450L358 147H442L800 450');p(3,'0 0L393 162 800 0');p(0,'40 0H760L400 155');for(let k=0;k<13;k++){let v=k*k*1.28;r(k%2?1:0,365-v*2,191+v,70+4*v,4+k*1.8);r(3,365-v*2,191+v,70+4*v,1.6)}p(4,'395 0H405L402 180L456 450H348L398 180');r(4,190,310,420,5);break;
+case 7:
+r(0,0,0,800,450);e(2,433,280,500,120);e(3,509,317,275,59);e(4,517,324,135,27);p(1,'0 200Q308 256 411 271L485 308 632 302 800 112V0H0');p(0,'0 257L201 261 245 344H0');p(0,'0 321L236 304 366 329 513 337 572 314 672 279 800 266V450H0');for(let k=0;k<32;k++)e(4,309+k*9,249+76*Math.sin(k*1.36),1,1,.52);break;
+case 8:
+r(0,0,0,800,450);for(let k=0;k<9;k++){let o=60+k*36;for(let x of [0,800]){e(3,x,176,413-k*38,277-k*16);e(2,x,171,411-k*38,277-k*16);e(0,x,164,401-k*38,277-k*16)}}r(4,353,192,94,75);p(1,'0 430L352 267H448L800 430V450H0');p(3,'375 450L398 266 402 266 425 450');break;
+case 9:
+r(4,0,0,800,450);e(0,369,-41,302,178);for(let k=0;k<8;k++){r(k%2?1:0,0,186+k*14,800,12);for(let s=0;s<60;s++)r(2,s*14,189+k*14,3,5)}
+e(3,413,424,632,132);e(4,441,433,600,131);p(0,'0 301L398 367 0 345');staff(397,367,45);break;
+case 10:
+r(0,0,0,800,450);e(1,427,202,252,252);e(2,427,202,238,238);e(4,427,202,209,209);p(3,'210 233L278 211 311 214 329 203 370 214 516 224 566 204 643 223V370H210');r(2,190,241,450,170);for(let k=0;k<11;k++)r(4,251+k*9,254+k*4,95-k*5,1,.45);for(let k=0;k<8;k++)r(1,260+k*46,0,5,308);r(0,0,308,800,142);p(3,'0 435L260 308H575L546 450H0',.6);break;
+case 11:
+r(2,0,0,800,450);e(0,393,179,221,222);e(3,414,179,205,205);e(4,443,181,177,177);r(1,0,290,800,160);r(3,0,291,800,8);r(0,0,0,170,291);r(0,533,192,267,98);r(2,533,192,53,98);r(4,522,171,4,119);p(3,'362 290H510L249 450H0');p(2,'400 302H519L319 450H281');break;
+case 12:
+r(4,0,0,800,450);for(let k=0;k<7;k++){let w=k*46+32;p(1+k%2,'0 0H'+(400-w*1.31)+'L'+(400-w)+' '+(219+k*23)+' 0 450');p(k%2,'800 0H'+(400+w*1.31)+'L'+(400+w)+' '+(219+k*23)+' 800 450')}p(0,'140 0H660L400 165');p(2,'330 220H470L800 376V450H0V376');p(4,'394 220H406L449 450H345');break;
+case 13:
+r(1,0,0,800,450);e(2,296,358,493,280);e(1,348,337,348,170);e(0,446,304,198,111);p(3,'0 360Q31 302 164 302H315Q350 302 358 349L750 399V460H0');p(2,'0 387Q36 324 158 326H315V460H0');p(4,'195 0H313L588 450H249',.24);e(4,261,32,103,25);e(4,352,350,64,6);break;
+case 14:
+r(2,0,0,800,450);for(let [x,y,w] of [[75,261,139],[637,249,200],[499,253,141],[283,297,158],[723,379,143],[436,392,82],[92,458,160]]){e(4,x,y,w,w*1.17);e(3,x-1,y+6,w-1,w*1.17);e(1,x-2,y+13,w-5,w*1.18);e(0,x-11,y+38,w-17,w*1.14)}break;
+case 15:
+ridge(3,466);e(2,324,-49,360,268);for(let k=0;k<9;k++){let x=74+k*65;line(0,x,-49+265*Math.sqrt(1-((x-324)/360)**2),320+k*12,346,1.6)}e(1,324,-55,350,270);e(3,346,-78,320,266);for(let k=0;k<5;k++)e(2,284-k*13,-39,230-k*29,216,.55);p(0,'297 322H446L421 372H330');e(1,289,413,118,5);break;
+}
+return '<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg" aria-label="原创明度分块构图示意" role="img">'+grad+a+'<rect width="800" height="450" filter="url(#paper)" opacity=".15" style="mix-blend-mode:soft-light"/></svg>'
+}
+const $=id=>document.getElementById(id),pages=['studio','grammar','atlas','surfaces','motion','production','examples','sources'],navs=['创作台','美术语言','场景图谱','平面物料','视频声音','分镜制片','案例','资料来源'];
+let scene=3,mode=0,tipTimer;
+const examples=['盐壳上的观测哨','风暴前最后一个信标','日食中的巡行器','风蚀峡谷里的藏书库','岩层深处的织坊','守水人的地下回廊','可折叠的听证厅','烟幕后方的浮港','夜班供水机房','白日试验场','海崖上的潮汐档案馆','水庭里的香器','远端密室的来访者','石屋里的旧茶壶','冰原上的种子库','高空采雾船'];
+const labels=['手机锁屏','海报','纹样','短视频'];
+const motifs=['风切沙脊','岩拱集水','折阶光缝'];
+const structures=['上下两道脊线错开半格，迎风坡陡，背风坡缓，左右端点对齐','六条环抱的弧槽，右侧逐级错开的开口，底部留一枚楔形','上下两组旋转对置的阶梯剪影，以贯通的负形缝分隔'];
+const layouts=['双行已错位，整格直铺','反白弧线，适合压凹与封签','正负形互换，适合硬盒和织带'];
+const files=['wind-crest','stone-vault','folded-slit'];
+function download(body,filename,type){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([body],{type}));a.href=u;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),3500)}
+function toast(t){$('toast').hidden=false;$('toast').textContent=t;clearTimeout(tipTimer);tipTimer=setTimeout(()=>$('toast').hidden=true,2000)}
+async function copyText(t){try{await navigator.clipboard.writeText(t);toast('已复制')}catch{let a=document.createElement('textarea');a.value=t;a.style='position:fixed;left:0;top:0;opacity:0';document.body.append(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch{}a.remove();if(ok)toast('已复制');else window.prompt('请选中文字复制',t)}}
+function setActive(parent,index){[...$(parent).children].forEach((b,i)=>{b.classList.toggle('on',index===i);b.setAttribute('aria-pressed',index===i?'true':'false')})}
+function btn(parent,title,fn){let b=document.createElement('button');b.textContent=title;b.onclick=fn;$(parent).appendChild(b);return b}
+function promptText(){
+let v=looks[scene],t=$('theme').value.trim()||examples[scene],k=v.tile,z=v.hex;
+let base='以「'+t+'」为主体，传达'+v.mood+'。'+v.shape+'。'+v.light+'。材质以'+v.mat+'为主。暗、中、亮三档参考 '+[z[0],z[2],z[4]].join('、')+'。';
+let arr=[
+'竖版手机锁屏，1440 × 3120，满幅净图。'+base+'\n\n上方约 30% 用低细节大色面，主轮廓的转折落在中下部，底部约 12% 避开关键细节。以门、刻度或连接件提示尺度。保留暗部层次。无字、无界面、无边框。按实际机型复核时钟与通知遮挡。',
+'4∶5 竖版主视觉，适合海报和社媒。'+base+'\n\n主体靠近光暗交界，轮廓在缩略图上仍然可读。让一种真实的材料痕迹承担近看细节，保留左上方平整负形给标题。先做不含字的底图，再独立排入准确文案。避免无来历的发光装饰和多重焦点。',
+'为「'+t+'」制作可连续平铺的印刷纹样，取「'+v.name+'」的'+v.mood+'感。把'+v.mat+'的质感压缩为线、面和镂空。\n\n以「'+motifs[k]+'」为几何起点。'+structures[k]+'。单元 60 × 60 mm，按整格直铺，参考 '+z[0]+' 与 '+z[4]+' 两色，按底材校正对比度。无透视、渐变、文字或样机。交可编辑 SVG 单元及 3×3 预览。检查接缝、四角和实际线宽，按供应商规格打样。',
+'制作 12 秒原创竖屏短片，9∶16，24 fps。'+base+'\n\n0–3 秒　固定远景，交代主形和通路。\n3–5 秒　切近景，让材料表面先出现轻微变化。\n5–9 秒　保持一条动作轨迹。'+v.move+'。\n9–12 秒　回到远景，让变化后的空间停留片刻。\n\n声音以'+v.sound+'为线索。主事件前压低底声，让一次近处触响跨过剪点。首镜藏住主形的一条边，借熟悉的小物件提示尺度。末镜保留同一参照，交代变化。逐镜确认道具状态、光向与视线连续。无意外黑边或烧录字样。'
+];$('prompt').value=arr[mode];$('status').textContent=mode===2?'下方可直接下载「'+motifs[k]+'」原始单元。':''}
+function choose(j,reset=false){
+let old=examples[scene];scene=j;let v=looks[j];if(reset||!$('theme').value.trim()||$('theme').value===old)$('theme').value=examples[j];$('index').textContent='PLATE　'+v.id+'　/　16';$('name').textContent=v.name;$('mood').textContent=v.mood;$('src').textContent='取色图注 · '+v.source;$('dia').innerHTML=diagram(j,v.hex);$('palette').replaceChildren();
+v.hex.forEach(h=>{let b=btn('palette',h,()=>copyText(h));b.className='swatch';let i=document.createElement('i');i.style.background=h;b.prepend(i);b.title='复制 '+h});
+$('specs').replaceChildren();for(let [k,x] of [['构图',v.shape],['光线',v.light],['材料',v.mat],['纠偏',v.fix]]){let d=document.createElement('div');d.className='spec';let a=document.createElement('dt'),b=document.createElement('dd');a.textContent=k;b.textContent=x+'。';d.append(a,b);$('specs').append(d)}
+setActive('scenes',j);document.querySelectorAll('.tile').forEach((el,i)=>el.classList.toggle('on',i===v.tile));promptText()}
+function changePage(){let i=pages.indexOf(location.hash.slice(1));if(i<0)i=0;pages.forEach((x,k)=>$(x).hidden=k!==i);setActive('nav',i);window.scrollTo(0,0);$('nav').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
+function saveTile(j){download(tiles[j],files[j]+'.svg','image/svg+xml;charset=utf-8')}
+function saveCsv(){download('\uFEFF'+csv,'沙丘-色样记录.csv','text/csv;charset=utf-8')}
+looks.forEach((v,j)=>{let b=btn('scenes',v.name,()=>choose(j));b.className='scene';let a=document.createElement('span');a.className='num';a.textContent=v.id;b.prepend(a);let s=document.createElement('i');s.style.background='linear-gradient(90deg,'+v.hex[0]+' 33%,'+v.hex[2]+' 33% 66%,'+v.hex[4]+' 66%)';b.append(s)});
+tiles.forEach((tile,i)=>{let d=document.createElement('div');d.className='tile';d.innerHTML='<div class="sample"></div><div class="pair"><b>'+motifs[i]+'</b><button class="down" aria-label="下载'+motifs[i]+' SVG">SVG ↓</button></div><div class="desc">'+layouts[i]+'</div>';d.querySelector('.sample').style.backgroundImage='url("data:image/svg+xml;charset=utf-8,'+encodeURIComponent(tile)+'")';d.querySelector('button').onclick=()=>saveTile(i);$('patterns').append(d)});
+navs.forEach((s,i)=>btn('nav',s,()=>{if(location.hash==='#'+pages[i])changePage();else location.hash=pages[i]}));
+labels.forEach((s,i)=>btn('mode',s,()=>{if(i===mode)return;mode=i;setActive('mode',mode);promptText()}));
+$('theme').oninput=promptText;$('copy').onclick=()=>copyText($('prompt').value);$('save').onclick=()=>download($('prompt').value,looks[scene].name+'-'+labels[mode]+'.txt','text/plain;charset=utf-8');$('restore').onclick=()=>choose(scene,true);$('csv').onclick=saveCsv;
+document.querySelectorAll('[data-file]').forEach(a=>a.onclick=e=>{e.preventDefault();let t=a.dataset.file;if(t==='csv')saveCsv();else saveTile(+t)});
+window.addEventListener('hashchange',changePage);setActive('mode',0);choose(scene,true);changePage();
+
+const harbor = [["shot", "in_frame", "out_frame", "scale", "frame_start", "action", "frame_end", "camera", "sound", "asset", "state_in", "state_out", "cut"], ["01", "0", "72", "极远景", "浅灰海雾占画面上半部。左下沿岸露出一小段黑墙", "一辆两轮检修车向右驶出墙影", "小车停在一排细白竖线下方", "低机位固定。墙顶留在画外", "远浪里逐渐听清一声轮轴摩擦", "H7", "左止点", "左止点", "顺小车的行进方向切近"], ["02", "72", "132", "远景", "车轮与最近的白线重叠", "镜头向右横移越过一根湿黑立柱", "白线分解成一列爬梯。车顶只到第二档", "沿堤岸缓慢右移。保留远墙的朝向", "柱子遮住小车时海浪变闷。柱后传来金属轻碰", "H7", "左止点", "左止点", "从梯档的水平边切到铜件导槽"], ["03", "132", "180", "特写", "三槽铜闩停在左端。戴手套的右手拇指抵住左肩", "向右推过中间卡点直抵右端", "拇指仍压住铜闩。底座右下的缺口保持可见", "机位贴平槽口固定。左侧天光照亮磨痕", "抽远海浪。拇指摩擦后是一声短促的卡响", "H7", "左止点", "右止点", "卡响尾音跨切到墙脚"], ["04", "180", "288", "大远景", "墙脚是一整条暗线。检修车停在左侧堤面", "整扇闸门沿两侧导轨缓慢上升", "门下露出一线亮海。滴水越过门沿继续落下", "正面固定。爬梯留在左侧不动。闸顶始终出画", "先听索轮吃力。亮线出现后远浪重新涌入", "H7", "右止点", "右止点", "门停稳后按亮线位置切回首机位"], ["05", "288", "360", "极远景", "回到首镜机位。亮线横贯黑墙下缘", "一艘小拖船沿亮线由左向右通过", "船离开墙影。水面仍有一道细白尾迹", "固定等船出影。最后半秒只看尾迹", "马达声向右退远。只留岸边的一滴水", "H7", "右止点", "右止点", "保留余波后结束"]];
+const master=harbor.slice(1),fields=harbor[0],durations=[];
+let chosen=0;
+function shotCSV(rows){
+ const lines=[fields,...rows].map(row=>row.map(s=>/[",\r\n]/.test(s)?'"'+String(s).replaceAll('"','""')+'"':s).join(','));
+ download('\uFEFF'+lines.join('\r\n')+'\r\n','fog-harbor-24fps.csv','text/csv;charset=utf-8');
+}
+function currentPlan(){
+ if(durations.some(i=>!i.validity.valid))return null;
+ let end=0;
+ return master.map((s,j)=>{const st=end;end+=durations[j].valueAsNumber;return [s[0],st,end,...s.slice(3)]});
+}
+function drawCuts(){
+ const plan=currentPlan(),slot=$('readout');slot.replaceChildren();
+ $('getPlan').disabled=!plan;
+ setActive('strip',chosen);
+ if(!plan){$('totalFrames').textContent='每镜请填写 1 至 999 的整数帧数。';return}
+ plan.forEach((s,i)=>$('strip').children[i].style.flexGrow=String(s[2]-s[1]));
+ const r=plan[chosen],end=plan[plan.length-1][2],title=document.createElement('h3');
+ const seconds=n=>Number((n/24).toFixed(3));
+ title.textContent='镜 '+r[0]+'　'+r[3]+'　·　'+seconds(r[1])+' – '+seconds(r[2])+' 秒';
+ slot.append(title);
+ for(const [label,val] of [['画面',r[4]+' → '+r[5]+' → '+r[6]],['机位',r[7]],['声音',r[8]],['场记',r[9]+'　'+r[10]+' → '+r[11]],['剪接',r[12]]]){
+  const row=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');
+  row.className='spec';dt.textContent=label;dd.textContent=val;row.append(dt,dd);slot.append(row);
+ }
+ $('totalFrames').textContent=end+' 帧 · '+seconds(end)+' 秒'+(end===360?'　已对齐 15 秒':'　与原版相差 '+Math.abs(end-360)+' 帧');
+}
+master.forEach((r,j)=>{
+ const b=btn('strip',r[0],()=>{chosen=j;drawCuts()});b.setAttribute('aria-label','镜头 '+r[0]+' '+r[3]);
+ const lab=document.createElement('label'),entry=document.createElement('input');
+ lab.textContent='镜 '+r[0];entry.type='number';entry.min=1;entry.max=999;entry.step=1;entry.required=true;
+ entry.value=entry.defaultValue=String(r[2]-r[1]);entry.setAttribute('aria-label','第 '+r[0]+' 镜帧数');
+ entry.addEventListener('focus',()=>{chosen=j;drawCuts()});entry.addEventListener('input',drawCuts);
+ lab.append(entry);durations.push(entry);$('durations').append(lab);
+});
+$('getPlan').onclick=()=>{const rows=currentPlan();if(rows)shotCSV(rows)};
+$('undoCuts').onclick=()=>{durations.forEach(i=>i.value=i.defaultValue);chosen=0;drawCuts()};
+document.querySelectorAll('[data-fog]').forEach(a=>a.onclick=e=>{e.preventDefault();shotCSV(master)});
+drawCuts();
+</script></body></html>
